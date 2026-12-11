@@ -13,3 +13,4 @@
 - 2026-12-11: exploratory pilot reasoning run stopped before completion to free the machine (qwen3.8-27b complete, medgemma-27b partial, two models not run).
 - 2026-12-11: confirmatory protocol v3 frozen at commit 6866c55; runs started.
 - 2026-12-11 about 17:07: local runner stopped and restarted as two processes (gemma3-27b resume, phi4-14b) after adding a --models argument; runs resume from the answered cases. No change to cases, prompts, parsing or analysis.
+- 2026-12-11: extension protocol (docs/PROTOCOL_EXTENSIONS.md) written and published before any extension call; designs E1 to E5 follow the confirmatory results and are labelled extensions.
