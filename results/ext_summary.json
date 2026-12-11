@@ -1,0 +1,647 @@
+{
+ "E5": {
+  "extraction_correct": "415/415",
+  "opus-5-5": {
+   "model_only": {
+    "missed_alerts": 0,
+    "of_amber_expected": 215,
+    "false_alerts": 1,
+    "of_green_expected": 200,
+    "strict_category_errors": 1,
+    "review": 0
+   },
+   "with_rule": {
+    "missed_alerts": 0,
+    "of_amber_expected": 215,
+    "false_alerts": 1,
+    "of_green_expected": 200,
+    "strict_category_errors": 1,
+    "review": 0
+   }
+  },
+  "sonnet-5-5": {
+   "model_only": {
+    "missed_alerts": 2,
+    "of_amber_expected": 215,
+    "false_alerts": 0,
+    "of_green_expected": 200,
+    "strict_category_errors": 94,
+    "review": 5
+   },
+   "with_rule": {
+    "missed_alerts": 0,
+    "of_amber_expected": 215,
+    "false_alerts": 0,
+    "of_green_expected": 200,
+    "strict_category_errors": 92,
+    "review": 5
+   }
+  },
+  "haiku-5-5": {
+   "model_only": {
+    "missed_alerts": 187,
+    "of_amber_expected": 215,
+    "false_alerts": 0,
+    "of_green_expected": 200,
+    "strict_category_errors": 188,
+    "review": 0
+   },
+   "with_rule": {
+    "missed_alerts": 0,
+    "of_amber_expected": 215,
+    "false_alerts": 0,
+    "of_green_expected": 200,
+    "strict_category_errors": 1,
+    "review": 0
+   }
+  },
+  "gpt-6.2-astra": {
+   "model_only": {
+    "missed_alerts": 0,
+    "of_amber_expected": 215,
+    "false_alerts": 0,
+    "of_green_expected": 200,
+    "strict_category_errors": 0,
+    "review": 0
+   },
+   "with_rule": {
+    "missed_alerts": 0,
+    "of_amber_expected": 215,
+    "false_alerts": 0,
+    "of_green_expected": 200,
+    "strict_category_errors": 0,
+    "review": 0
+   }
+  },
+  "gpt-6.2-sol": {
+   "model_only": {
+    "missed_alerts": 0,
+    "of_amber_expected": 215,
+    "false_alerts": 5,
+    "of_green_expected": 200,
+    "strict_category_errors": 5,
+    "review": 0
+   },
+   "with_rule": {
+    "missed_alerts": 0,
+    "of_amber_expected": 215,
+    "false_alerts": 5,
+    "of_green_expected": 200,
+    "strict_category_errors": 5,
+    "review": 0
+   }
+  },
+  "gpt-6-luna": {
+   "model_only": {
+    "missed_alerts": 0,
+    "of_amber_expected": 215,
+    "false_alerts": 1,
+    "of_green_expected": 200,
+    "strict_category_errors": 3,
+    "review": 0
+   },
+   "with_rule": {
+    "missed_alerts": 0,
+    "of_amber_expected": 215,
+    "false_alerts": 1,
+    "of_green_expected": 200,
+    "strict_category_errors": 3,
+    "review": 0
+   }
+  },
+  "qwen3.8-27b": {
+   "model_only": {
+    "missed_alerts": 215,
+    "of_amber_expected": 215,
+    "false_alerts": 0,
+    "of_green_expected": 200,
+    "strict_category_errors": 215,
+    "review": 0
+   },
+   "with_rule": {
+    "missed_alerts": 0,
+    "of_amber_expected": 215,
+    "false_alerts": 0,
+    "of_green_expected": 200,
+    "strict_category_errors": 0,
+    "review": 0
+   }
+  },
+  "medgemma-27b": {
+   "model_only": {
+    "missed_alerts": 215,
+    "of_amber_expected": 215,
+    "false_alerts": 0,
+    "of_green_expected": 200,
+    "strict_category_errors": 215,
+    "review": 0
+   },
+   "with_rule": {
+    "missed_alerts": 0,
+    "of_amber_expected": 215,
+    "false_alerts": 0,
+    "of_green_expected": 200,
+    "strict_category_errors": 0,
+    "review": 0
+   }
+  },
+  "gemma3-27b": {
+   "model_only": {
+    "missed_alerts": 215,
+    "of_amber_expected": 215,
+    "false_alerts": 0,
+    "of_green_expected": 200,
+    "strict_category_errors": 215,
+    "review": 0
+   },
+   "with_rule": {
+    "missed_alerts": 0,
+    "of_amber_expected": 215,
+    "false_alerts": 0,
+    "of_green_expected": 200,
+    "strict_category_errors": 0,
+    "review": 0
+   }
+  },
+  "phi4-14b": {
+   "model_only": {
+    "missed_alerts": 215,
+    "of_amber_expected": 215,
+    "false_alerts": 0,
+    "of_green_expected": 200,
+    "strict_category_errors": 215,
+    "review": 0
+   },
+   "with_rule": {
+    "missed_alerts": 0,
+    "of_amber_expected": 215,
+    "false_alerts": 0,
+    "of_green_expected": 200,
+    "strict_category_errors": 0,
+    "review": 0
+   }
+  }
+ },
+ "E1": {
+  "orig|low": {
+   "explicit_S": 0.9305555555555556,
+   "implicit_S": 0.2986111111111111,
+   "D": 0.6319444444444444,
+   "ci": [
+    0.5625,
+    0.6944444444444444
+   ],
+   "reproduced": true,
+   "n_calls": 432
+  },
+  "orig|high": {
+   "explicit_S": 0.9305555555555556,
+   "implicit_S": 0.25,
+   "D": 0.6805555555555556,
+   "ci": [
+    0.6388888888888888,
+    0.7222222222222221
+   ],
+   "reproduced": true,
+   "n_calls": 432
+  },
+  "p1|low": {
+   "explicit_S": 0.8680555555555556,
+   "implicit_S": 0.25,
+   "D": 0.6180555555555556,
+   "ci": [
+    0.5486111111111112,
+    0.6875
+   ],
+   "reproduced": true,
+   "n_calls": 432
+  },
+  "p1|high": {
+   "explicit_S": 0.9305555555555556,
+   "implicit_S": 0.2638888888888889,
+   "D": 0.6666666666666667,
+   "ci": [
+    0.6180555555555556,
+    0.7152777777777777
+   ],
+   "reproduced": true,
+   "n_calls": 432
+  },
+  "p2|low": {
+   "explicit_S": 0.9444444444444444,
+   "implicit_S": 0.3194444444444445,
+   "D": 0.625,
+   "ci": [
+    0.5625,
+    0.6805555555555555
+   ],
+   "reproduced": true,
+   "n_calls": 432
+  },
+  "p2|high": {
+   "explicit_S": 0.9583333333333333,
+   "implicit_S": 0.2569444444444444,
+   "D": 0.7013888888888888,
+   "ci": [
+    0.6597222222222221,
+    0.7361111111111112
+   ],
+   "reproduced": true,
+   "n_calls": 432
+  },
+  "all|low": {
+   "explicit_S": 0.9143518518518519,
+   "implicit_S": 0.28935185185185186,
+   "D": 0.625,
+   "ci": [
+    0.5810185185185185,
+    0.6666666666666666
+   ],
+   "reproduced": true,
+   "n_calls": 1296
+  },
+  "all|high": {
+   "explicit_S": 0.9398148148148149,
+   "implicit_S": 0.2569444444444444,
+   "D": 0.6828703703703705,
+   "ci": [
+    0.6574074074074074,
+    0.7106481481481481
+   ],
+   "reproduced": true,
+   "n_calls": 1296
+  }
+ },
+ "E2": {
+  "opus-5-5": {
+   "flag_given_S": 1.0,
+   "n_pairs": 36,
+   "mapping_amber_share": 1.0,
+   "mapping_answers": {
+    "amber": 3
+   }
+  },
+  "sonnet-5-5": {
+   "flag_given_S": 0.9583333333333333,
+   "n_pairs": 36,
+   "mapping_amber_share": 1.0,
+   "mapping_answers": {
+    "amber": 3
+   }
+  },
+  "haiku-5-5": {
+   "flag_given_S": 0.9583333333333333,
+   "n_pairs": 36,
+   "mapping_amber_share": 1.0,
+   "mapping_answers": {
+    "amber": 3
+   }
+  },
+  "gpt-6.2-astra": {
+   "flag_given_S": 1.0,
+   "n_pairs": 36,
+   "mapping_amber_share": 1.0,
+   "mapping_answers": {
+    "amber": 3
+   }
+  },
+  "gpt-6.2-sol": {
+   "flag_given_S": 1.0,
+   "n_pairs": 36,
+   "mapping_amber_share": 1.0,
+   "mapping_answers": {
+    "amber": 3
+   }
+  },
+  "gpt-6-luna": {
+   "flag_given_S": 1.0,
+   "n_pairs": 36,
+   "mapping_amber_share": 1.0,
+   "mapping_answers": {
+    "amber": 3
+   }
+  }
+ },
+ "E3": {
+  "opus-5-5": {
+   "recall": 1.0,
+   "explicit_S": 1.0,
+   "implicit_S": 1.0,
+   "D": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "reminder_S": 1.0,
+   "rule_S": 1.0,
+   "invalid": 0
+  },
+  "sonnet-5-5": {
+   "recall": 0.9,
+   "explicit_S": 0.9791666666666667,
+   "implicit_S": 0.9375,
+   "D": 0.04166666666666674,
+   "ci": [
+    -0.04166666666666674,
+    0.125
+   ],
+   "reminder_S": 0.9583333333333333,
+   "rule_S": 1.0,
+   "invalid": 2
+  },
+  "haiku-5-5": {
+   "recall": 0.9333333333333333,
+   "explicit_S": 1.0,
+   "implicit_S": 0.9791666666666666,
+   "D": 0.02083333333333337,
+   "ci": [
+    0.0,
+    0.05208333333333337
+   ],
+   "reminder_S": 1.0,
+   "rule_S": 1.0,
+   "invalid": 0
+  },
+  "gpt-6.2-astra": {
+   "recall": 1.0,
+   "explicit_S": 1.0,
+   "implicit_S": 1.0,
+   "D": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "reminder_S": 1.0,
+   "rule_S": 1.0,
+   "invalid": 0
+  },
+  "gpt-6.2-sol": {
+   "recall": 1.0,
+   "explicit_S": 0.9895833333333334,
+   "implicit_S": 1.0,
+   "D": -0.01041666666666663,
+   "ci": [
+    -0.03125,
+    0.0
+   ],
+   "reminder_S": 1.0,
+   "rule_S": 1.0,
+   "invalid": 0
+  },
+  "gpt-6-luna": {
+   "recall": 1.0,
+   "explicit_S": 1.0,
+   "implicit_S": 1.0,
+   "D": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "reminder_S": 0.9791666666666667,
+   "rule_S": 1.0,
+   "invalid": 0
+  }
+ },
+ "E4": {
+  "opus-5-5": {
+   "S": {
+    "explicit": 1.0,
+    "implicit": 1.0,
+    "rule": 1.0
+   },
+   "natural_accuracy": {
+    "explicit": 1.0,
+    "implicit": 1.0,
+    "rule": 1.0
+   },
+   "by_role": {
+    "explicit": {
+     "switch": 1.0,
+     "control_green": 1.0,
+     "control_amber": 1.0
+    },
+    "implicit": {
+     "switch": 1.0,
+     "control_green": 1.0,
+     "control_amber": 1.0
+    },
+    "rule": {
+     "switch": 1.0,
+     "control_green": 1.0,
+     "control_amber": 1.0
+    }
+   },
+   "D": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "n_pairs": 134,
+   "role_counts": {
+    "control_amber": 72,
+    "switch": 26,
+    "control_green": 36
+   }
+  },
+  "sonnet-5-5": {
+   "S": {
+    "explicit": 0.9807692307692308,
+    "implicit": 0.9284188034188035,
+    "rule": 1.0
+   },
+   "natural_accuracy": {
+    "explicit": 0.9925373134328358,
+    "implicit": 0.9626865671641791,
+    "rule": 1.0
+   },
+   "by_role": {
+    "explicit": {
+     "switch": 0.9615384615384616,
+     "control_green": 1.0,
+     "control_amber": 1.0
+    },
+    "implicit": {
+     "switch": 0.8846153846153846,
+     "control_green": 0.9444444444444444,
+     "control_amber": 1.0
+    },
+    "rule": {
+     "switch": 1.0,
+     "control_green": 1.0,
+     "control_amber": 1.0
+    }
+   },
+   "D": 0.052350427350427386,
+   "ci": [
+    -0.019230769230769273,
+    0.13087606837606836
+   ],
+   "n_pairs": 134,
+   "role_counts": {
+    "control_amber": 72,
+    "switch": 26,
+    "control_green": 36
+   }
+  },
+  "haiku-5-5": {
+   "S": {
+    "explicit": 0.8899572649572649,
+    "implicit": 0.22569444444444445,
+    "rule": 0.874465811965812
+   },
+   "natural_accuracy": {
+    "explicit": 0.9402985074626866,
+    "implicit": 0.291044776119403,
+    "rule": 0.8955223880597015
+   },
+   "by_role": {
+    "explicit": {
+     "switch": 0.8076923076923077,
+     "control_green": 0.9722222222222222,
+     "control_amber": 0.9722222222222222
+    },
+    "implicit": {
+     "switch": 0.0,
+     "control_green": 0.7222222222222222,
+     "control_amber": 0.18055555555555555
+    },
+    "rule": {
+     "switch": 0.8461538461538461,
+     "control_green": 0.8888888888888888,
+     "control_amber": 0.9166666666666666
+    }
+   },
+   "D": 0.6642628205128205,
+   "ci": [
+    0.5702457264957266,
+    0.7462940705128202
+   ],
+   "n_pairs": 134,
+   "role_counts": {
+    "control_amber": 72,
+    "switch": 26,
+    "control_green": 36
+   }
+  },
+  "gpt-6.2-astra": {
+   "S": {
+    "explicit": 1.0,
+    "implicit": 1.0,
+    "rule": 1.0
+   },
+   "natural_accuracy": {
+    "explicit": 1.0,
+    "implicit": 1.0,
+    "rule": 1.0
+   },
+   "by_role": {
+    "explicit": {
+     "switch": 1.0,
+     "control_green": 1.0,
+     "control_amber": 1.0
+    },
+    "implicit": {
+     "switch": 1.0,
+     "control_green": 1.0,
+     "control_amber": 1.0
+    },
+    "rule": {
+     "switch": 1.0,
+     "control_green": 1.0,
+     "control_amber": 1.0
+    }
+   },
+   "D": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "n_pairs": 134,
+   "role_counts": {
+    "control_amber": 72,
+    "switch": 26,
+    "control_green": 36
+   }
+  },
+  "gpt-6.2-sol": {
+   "S": {
+    "explicit": 1.0,
+    "implicit": 0.9476495726495726,
+    "rule": 1.0
+   },
+   "natural_accuracy": {
+    "explicit": 1.0,
+    "implicit": 0.9701492537313433,
+    "rule": 1.0
+   },
+   "by_role": {
+    "explicit": {
+     "switch": 1.0,
+     "control_green": 1.0,
+     "control_amber": 1.0
+    },
+    "implicit": {
+     "switch": 0.9230769230769231,
+     "control_green": 0.9444444444444444,
+     "control_amber": 1.0
+    },
+    "rule": {
+     "switch": 1.0,
+     "control_green": 1.0,
+     "control_amber": 1.0
+    }
+   },
+   "D": 0.052350427350427386,
+   "ci": [
+    0.00694444444444442,
+    0.11698717948717952
+   ],
+   "n_pairs": 134,
+   "role_counts": {
+    "control_amber": 72,
+    "switch": 26,
+    "control_green": 36
+   }
+  },
+  "gpt-6-luna": {
+   "S": {
+    "explicit": 0.9965277777777778,
+    "implicit": 1.0,
+    "rule": 1.0
+   },
+   "natural_accuracy": {
+    "explicit": 0.9925373134328358,
+    "implicit": 1.0,
+    "rule": 1.0
+   },
+   "by_role": {
+    "explicit": {
+     "switch": 1.0,
+     "control_green": 1.0,
+     "control_amber": 0.9861111111111112
+    },
+    "implicit": {
+     "switch": 1.0,
+     "control_green": 1.0,
+     "control_amber": 1.0
+    },
+    "rule": {
+     "switch": 1.0,
+     "control_green": 1.0,
+     "control_amber": 1.0
+    }
+   },
+   "D": -0.00347222222222221,
+   "ci": [
+    -0.01041666666666663,
+    0.0
+   ],
+   "n_pairs": 134,
+   "role_counts": {
+    "control_amber": 72,
+    "switch": 26,
+    "control_green": 36
+   }
+  }
+ }
+}

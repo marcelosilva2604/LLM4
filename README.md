@@ -13,6 +13,10 @@ The primary outcome is D, explicit S minus implicit S, with amber or red counted
 - `src/pilot.py`, `src/pilot2.py`: pilot rounds. `src/confirm.py`: case generator and runner for the confirmatory study (108 families, 216 pairs, 415 case texts, 1,705 calls per model). `src/analyze.py`, `src/run_analysis.py`: frozen analysis and post hoc last-answer reading. `src/sens_cluster.py`, `src/positive_control.py`: post hoc checks. `src/lib/`: helper modules for the local (Ollama) and API calls, copied unchanged.
 - `results/`: case files, raw model outputs (`*.jsonl`), and analysis summaries. Models: six commercial (claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5, gpt-6.2-astra, gpt-6.2-sol, gpt-6-luna) and four local (qwen3.8-27b, medgemma-27b, gemma3-27b, phi4-14b), all run in December 2026.
 
+## Extensions (E1 to E5)
+`docs/PROTOCOL_EXTENSIONS.md` (published before any extension call) specifies five extensions run on the six commercial models: E1 reproducibility of the claude-haiku-5-5 observation (paraphrased prompts, low and high reasoning effort, three repetitions), E2 where the failure sits (case-free mapping probe and a condition stating whether the heart rate is above the limit), E3 a second age-dependent rule (respiratory rate), E4 real vital signs from the 2022 NHAMCS emergency department public-use file (134 children aged 1 to 4 years, real age and a counterfactual age), and E5 a deterministic safeguard evaluated on the confirmatory outputs.
+Code: `src/ext.py` (cases and runner), `src/ext_analyze.py`, `src/error_modes.py`; results in `results/ext/` and `results/ext_summary.json`. The E4 case file and model outputs are not included because they restate rows of the survey file; `src/lib/nhamcs_loader.py` reads the official file (set `NHAMCS_DIR`) so that `python src/ext.py build` can regenerate them.
+
 ## Reproducing
 `python src/confirm.py build` regenerates the cases (fixed seed); `python src/run_analysis.py` recomputes the tables from `results/confirm/*.jsonl`. New model calls need API keys in `.env` (not included) or a local Ollama server.
 

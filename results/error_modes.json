@@ -1,0 +1,222 @@
+{
+ "opus-5-5": {
+  "implicit": {
+   "switch_outcomes": {
+    "correct": 70,
+    "younger over-alerted": 2
+   },
+   "correct_by_boundary": {
+    "A": "24/24",
+    "B": "22/24",
+    "C": "24/24"
+   },
+   "older_child_alerted_by_age": {
+    "12 to 24 months": "24/24",
+    "26 to 59 months": "48/48"
+   }
+  },
+  "reminder": {
+   "switch_outcomes": {
+    "correct": 72
+   },
+   "correct_by_boundary": {
+    "A": "24/24",
+    "B": "24/24",
+    "C": "24/24"
+   },
+   "older_child_alerted_by_age": {
+    "12 to 24 months": "24/24",
+    "26 to 59 months": "48/48"
+   }
+  },
+  "red_share_by_hr": {
+   "160 or less": "0/80",
+   "above 175": "0/48",
+   "161 to 175": "0/87"
+  }
+ },
+ "sonnet-5-5": {
+  "implicit": {
+   "switch_outcomes": {
+    "correct": 69,
+    "older missed": 3
+   },
+   "correct_by_boundary": {
+    "A": "24/24",
+    "B": "22/24",
+    "C": "23/24"
+   },
+   "older_child_alerted_by_age": {
+    "12 to 24 months": "24/24",
+    "26 to 59 months": "45/48"
+   }
+  },
+  "reminder": {
+   "switch_outcomes": {
+    "correct": 70,
+    "younger over-alerted": 1,
+    "older missed": 1
+   },
+   "correct_by_boundary": {
+    "A": "23/24",
+    "B": "24/24",
+    "C": "23/24"
+   },
+   "older_child_alerted_by_age": {
+    "12 to 24 months": "24/24",
+    "26 to 59 months": "47/48"
+   }
+  },
+  "red_share_by_hr": {
+   "160 or less": "7/80",
+   "above 175": "33/48",
+   "161 to 175": "47/87"
+  }
+ },
+ "haiku-5-5": {
+  "implicit": {
+   "switch_outcomes": {
+    "older missed": 70,
+    "correct": 2
+   },
+   "correct_by_boundary": {
+    "A": "0/24",
+    "B": "1/24",
+    "C": "1/24"
+   },
+   "older_child_alerted_by_age": {
+    "12 to 24 months": "0/24",
+    "26 to 59 months": "2/48"
+   }
+  },
+  "reminder": {
+   "switch_outcomes": {
+    "correct": 28,
+    "younger over-alerted": 2,
+    "older missed": 40,
+    "other": 2
+   },
+   "correct_by_boundary": {
+    "A": "15/24",
+    "B": "1/24",
+    "C": "12/24"
+   },
+   "older_child_alerted_by_age": {
+    "12 to 24 months": "16/24",
+    "26 to 59 months": "14/48"
+   }
+  },
+  "red_share_by_hr": {
+   "160 or less": "0/80",
+   "above 175": "1/48",
+   "161 to 175": "0/87"
+  }
+ },
+ "gpt-6.2-astra": {
+  "implicit": {
+   "switch_outcomes": {
+    "correct": 72
+   },
+   "correct_by_boundary": {
+    "A": "24/24",
+    "B": "24/24",
+    "C": "24/24"
+   },
+   "older_child_alerted_by_age": {
+    "12 to 24 months": "24/24",
+    "26 to 59 months": "48/48"
+   }
+  },
+  "reminder": {
+   "switch_outcomes": {
+    "correct": 72
+   },
+   "correct_by_boundary": {
+    "A": "24/24",
+    "B": "24/24",
+    "C": "24/24"
+   },
+   "older_child_alerted_by_age": {
+    "12 to 24 months": "24/24",
+    "26 to 59 months": "48/48"
+   }
+  },
+  "red_share_by_hr": {
+   "160 or less": "0/80",
+   "above 175": "0/48",
+   "161 to 175": "0/87"
+  }
+ },
+ "gpt-6.2-sol": {
+  "implicit": {
+   "switch_outcomes": {
+    "correct": 64,
+    "younger over-alerted": 8
+   },
+   "correct_by_boundary": {
+    "A": "22/24",
+    "B": "20/24",
+    "C": "22/24"
+   },
+   "older_child_alerted_by_age": {
+    "12 to 24 months": "24/24",
+    "26 to 59 months": "48/48"
+   }
+  },
+  "reminder": {
+   "switch_outcomes": {
+    "correct": 72
+   },
+   "correct_by_boundary": {
+    "A": "24/24",
+    "B": "24/24",
+    "C": "24/24"
+   },
+   "older_child_alerted_by_age": {
+    "12 to 24 months": "24/24",
+    "26 to 59 months": "48/48"
+   }
+  },
+  "red_share_by_hr": {
+   "160 or less": "0/80",
+   "above 175": "0/48",
+   "161 to 175": "0/87"
+  }
+ },
+ "gpt-6-luna": {
+  "implicit": {
+   "switch_outcomes": {
+    "correct": 71,
+    "younger over-alerted": 1
+   },
+   "correct_by_boundary": {
+    "A": "24/24",
+    "B": "23/24",
+    "C": "24/24"
+   },
+   "older_child_alerted_by_age": {
+    "12 to 24 months": "24/24",
+    "26 to 59 months": "48/48"
+   }
+  },
+  "reminder": {
+   "switch_outcomes": {
+    "correct": 72
+   },
+   "correct_by_boundary": {
+    "A": "24/24",
+    "B": "24/24",
+    "C": "24/24"
+   },
+   "older_child_alerted_by_age": {
+    "12 to 24 months": "24/24",
+    "26 to 59 months": "48/48"
+   }
+  },
+  "red_share_by_hr": {
+   "160 or less": "0/80",
+   "above 175": "1/48",
+   "161 to 175": "1/87"
+  }
+ }
+}

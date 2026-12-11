@@ -14,3 +14,4 @@
 - 2026-12-11: confirmatory protocol v3 frozen at commit 6866c55; runs started.
 - 2026-12-11 about 17:07: local runner stopped and restarted as two processes (gemma3-27b resume, phi4-14b) after adding a --models argument; runs resume from the answered cases. No change to cases, prompts, parsing or analysis.
 - 2026-12-11: extension protocol (docs/PROTOCOL_EXTENSIONS.md) written and published before any extension call; designs E1 to E5 follow the confirmatory results and are labelled extensions.
+- 2026-12-11: extensions E1 to E5 completed (E1 to E4 by API on six commercial models; E5 on existing outputs). Deviations: call rate was raised by restarting the runner with more workers (resumed from answered jobs); no change to cases, prompts, parsing or analysis. Outputs for E4 are not redistributed.
