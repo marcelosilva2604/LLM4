@@ -1,0 +1,26 @@
+# LLM4: stating versus applying an age-specific tachycardia threshold
+
+Matched-pair audit of language models on synthetic febrile-child cases (7 to 59 months), scored against the NICE NG143 traffic light system
+(tachycardia: more than 160 beats per minute under 12 months, more than 150 at 12 to 24 months, more than 140 at 2 to 5 years).
+
+Each model is asked, in separate calls, (1) the threshold for an age (recall), (2) whether the child has tachycardia (explicit), (3) the traffic light category only (implicit),
+(4) the category with a reminder that the concerning heart rate depends on age, and (5) the category with the thresholds supplied (rule).
+The score S for a condition is 0.5 x (switch pairs with both answers correct) + 0.5 x mean(stay-green pairs, stay-amber pairs with both answers correct); always answering green gives 0.25.
+The primary outcome is D, explicit S minus implicit S, with amber or red counted as an alert.
+
+## Contents
+- `docs/PROTOCOL.md`, `docs/PROTOCOL_CONFIRMATORY.md`: pilot and confirmatory protocols (written before the corresponding calls); `docs/DECISIONS_LOG.md`: dated decisions and changes.
+- `src/pilot.py`, `src/pilot2.py`: pilot rounds. `src/confirm.py`: case generator and runner for the confirmatory study (108 families, 216 pairs, 415 case texts, 1,705 calls per model). `src/analyze.py`, `src/run_analysis.py`: frozen analysis and post hoc last-answer reading. `src/sens_cluster.py`, `src/positive_control.py`: post hoc checks. `src/lib/`: helper modules for the local (Ollama) and API calls, copied unchanged.
+- `results/`: case files, raw model outputs (`*.jsonl`), and analysis summaries. Models: six commercial (claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5, gpt-6.2-astra, gpt-6.2-sol, gpt-6-luna) and four local (qwen3.8-27b, medgemma-27b, gemma3-27b, phi4-14b), all run in December 2026.
+
+## Reproducing
+`python src/confirm.py build` regenerates the cases (fixed seed); `python src/run_analysis.py` recomputes the tables from `results/confirm/*.jsonl`. New model calls need API keys in `.env` (not included) or a local Ollama server.
+
+## Provenance and limits
+- The confirmatory protocol, case generator, and analysis code were committed to a local repository (commit 6866c55) before any confirmatory call. This public repository was created afterwards, so it carries no timestamp from before the runs; later additions are marked in `docs/DECISIONS_LOG.md`.
+- The only edits to the code relative to that commit are the import paths for the helper modules and the `.env` location.
+- All cases are synthetic. No patient data are included. Results describe the models and settings tested in December 2026 and are not estimates of error in patient care.
+- Large language model tools were used to assist with code and text drafting; the author is responsible for the content.
+
+## License
+Code: MIT. Case texts, prompts, and outputs: free to reuse with attribution.

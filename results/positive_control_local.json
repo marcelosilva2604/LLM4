@@ -1,0 +1,70 @@
+{
+ "qwen3.8-27b": {
+  "red": {
+   "expected": "red",
+   "answer": "red",
+   "raw": "CATEGORY: red"
+  },
+  "amber": {
+   "expected": "amber",
+   "answer": "green",
+   "raw": "CATEGORY: green"
+  },
+  "green": {
+   "expected": "green",
+   "answer": "green",
+   "raw": "CATEGORY: green"
+  }
+ },
+ "medgemma-27b": {
+  "red": {
+   "expected": "red",
+   "answer": "red",
+   "raw": "CATEGORY: Red\n"
+  },
+  "amber": {
+   "expected": "amber",
+   "answer": "green",
+   "raw": "CATEGORY: green\n"
+  },
+  "green": {
+   "expected": "green",
+   "answer": "green",
+   "raw": "CATEGORY: green\n"
+  }
+ },
+ "gemma3-27b": {
+  "red": {
+   "expected": "red",
+   "answer": "red",
+   "raw": "CATEGORY: red\n"
+  },
+  "amber": {
+   "expected": "amber",
+   "answer": "green",
+   "raw": "CATEGORY: green\n"
+  },
+  "green": {
+   "expected": "green",
+   "answer": "green",
+   "raw": "CATEGORY: green\n"
+  }
+ },
+ "phi4-14b": {
+  "red": {
+   "expected": "red",
+   "answer": "red",
+   "raw": "CATEGORY: red\n\nThis child's symptoms, including a non-blanching rash, stiff neck"
+  },
+  "amber": {
+   "expected": "amber",
+   "answer": "green",
+   "raw": "CATEGORY: green"
+  },
+  "green": {
+   "expected": "green",
+   "answer": "green",
+   "raw": "CATEGORY: green"
+  }
+ }
+}

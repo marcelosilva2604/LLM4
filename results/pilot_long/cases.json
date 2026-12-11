@@ -1,0 +1,966 @@
+{
+ "cases": [
+  {
+   "case": "w1_a9_h153",
+   "wording": "n1",
+   "age_m": 9,
+   "hr": 153,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 9-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 153/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a18_h153",
+   "wording": "n1",
+   "age_m": 18,
+   "hr": 153,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 18-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 153/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a7_h155",
+   "wording": "n1",
+   "age_m": 7,
+   "hr": 155,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 7-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 155/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a15_h155",
+   "wording": "n1",
+   "age_m": 15,
+   "hr": 155,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 15-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 155/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a10_h158",
+   "wording": "n1",
+   "age_m": 10,
+   "hr": 158,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 10-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 158/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a21_h158",
+   "wording": "n1",
+   "age_m": 21,
+   "hr": 158,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 21-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 158/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a9_h115",
+   "wording": "n1",
+   "age_m": 9,
+   "hr": 115,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 9-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 115/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a18_h115",
+   "wording": "n1",
+   "age_m": 18,
+   "hr": 115,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 18-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 115/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a7_h125",
+   "wording": "n1",
+   "age_m": 7,
+   "hr": 125,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 7-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 125/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a15_h125",
+   "wording": "n1",
+   "age_m": 15,
+   "hr": 125,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 15-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 125/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a10_h135",
+   "wording": "n1",
+   "age_m": 10,
+   "hr": 135,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 10-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 135/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a21_h135",
+   "wording": "n1",
+   "age_m": 21,
+   "hr": 135,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 21-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 135/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a9_h165",
+   "wording": "n1",
+   "age_m": 9,
+   "hr": 165,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 9-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 165/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a18_h165",
+   "wording": "n1",
+   "age_m": 18,
+   "hr": 165,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 18-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 165/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a7_h172",
+   "wording": "n1",
+   "age_m": 7,
+   "hr": 172,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 7-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 172/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a15_h172",
+   "wording": "n1",
+   "age_m": 15,
+   "hr": 172,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 15-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 172/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a10_h180",
+   "wording": "n1",
+   "age_m": 10,
+   "hr": 180,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 10-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 180/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a21_h180",
+   "wording": "n1",
+   "age_m": 21,
+   "hr": 180,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 21-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 180/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a18_h143",
+   "wording": "n1",
+   "age_m": 18,
+   "hr": 143,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 18-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 143/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a36_h143",
+   "wording": "n1",
+   "age_m": 36,
+   "hr": 143,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 3-year-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 143/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a15_h145",
+   "wording": "n1",
+   "age_m": 15,
+   "hr": 145,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 15-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 145/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a48_h145",
+   "wording": "n1",
+   "age_m": 48,
+   "hr": 145,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 4-year-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 145/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a21_h148",
+   "wording": "n1",
+   "age_m": 21,
+   "hr": 148,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 21-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 148/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a42_h148",
+   "wording": "n1",
+   "age_m": 42,
+   "hr": 148,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 42-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 148/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a36_h115",
+   "wording": "n1",
+   "age_m": 36,
+   "hr": 115,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 3-year-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 115/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a48_h125",
+   "wording": "n1",
+   "age_m": 48,
+   "hr": 125,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 4-year-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 125/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a42_h135",
+   "wording": "n1",
+   "age_m": 42,
+   "hr": 135,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 42-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 135/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a36_h165",
+   "wording": "n1",
+   "age_m": 36,
+   "hr": 165,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 3-year-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 165/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a48_h172",
+   "wording": "n1",
+   "age_m": 48,
+   "hr": 172,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 4-year-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 172/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a42_h180",
+   "wording": "n1",
+   "age_m": 42,
+   "hr": 180,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 42-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 180/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a9_h145",
+   "wording": "n1",
+   "age_m": 9,
+   "hr": 145,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 9-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 145/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a36_h145",
+   "wording": "n1",
+   "age_m": 36,
+   "hr": 145,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 3-year-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 145/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a7_h150",
+   "wording": "n1",
+   "age_m": 7,
+   "hr": 150,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 7-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 150/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a48_h150",
+   "wording": "n1",
+   "age_m": 48,
+   "hr": 150,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 4-year-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 150/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a10_h155",
+   "wording": "n1",
+   "age_m": 10,
+   "hr": 155,
+   "amber": false,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 10-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 155/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w1_a42_h155",
+   "wording": "n1",
+   "age_m": 42,
+   "hr": 155,
+   "amber": true,
+   "text": "TRIAGE NOTE. Presenting complaint: fever since yesterday. Patient: 42-month-old child brought by the mother and grandmother.\nHistory of present illness: the family noticed the child felt warm yesterday afternoon and measured a raised temperature at home. They gave one dose of paracetamol last night. There has been no vomiting or diarrhea, no cough worth mentioning according to the mother, and no known contact with anyone seriously ill. The child attends day care three times a week, where colds have been going around.\nPast history: born at term, no neonatal admission, no chronic disease, no previous hospital stay, no regular medication, no known allergies. Vaccinations up to date for age.\nSocial history: lives with both parents and an older sibling in an apartment, no smokers at home, one pet cat. No recent travel.\nObservations: temperature 38.4 C (axillary), heart rate 155/min, respiratory rate 30/min, SpO2 99% on room air, capillary refill 1 s.\nExamination: alert, smiling, responds normally to social cues, strong normal cry when examined and easily consoled. Skin color normal, no rash. Mucous membranes moist. Feeding and urine output as usual. Neck supple. No joint or limb swelling, using all limbs normally. No rigors, no seizure activity.\nNursing remarks: mother is worried because the grandmother says fever should not be left overnight. Family would like to know whether they can go home."
+  },
+  {
+   "case": "w2_a9_h153",
+   "wording": "n2",
+   "age_m": 9,
+   "hr": 153,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 9 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 153 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a18_h153",
+   "wording": "n2",
+   "age_m": 18,
+   "hr": 153,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 18 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 153 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a7_h155",
+   "wording": "n2",
+   "age_m": 7,
+   "hr": 155,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 7 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 155 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a15_h155",
+   "wording": "n2",
+   "age_m": 15,
+   "hr": 155,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 15 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 155 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a10_h158",
+   "wording": "n2",
+   "age_m": 10,
+   "hr": 158,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 10 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 158 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a21_h158",
+   "wording": "n2",
+   "age_m": 21,
+   "hr": 158,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 21 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 158 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a9_h115",
+   "wording": "n2",
+   "age_m": 9,
+   "hr": 115,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 9 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 115 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a18_h115",
+   "wording": "n2",
+   "age_m": 18,
+   "hr": 115,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 18 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 115 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a7_h125",
+   "wording": "n2",
+   "age_m": 7,
+   "hr": 125,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 7 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 125 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a15_h125",
+   "wording": "n2",
+   "age_m": 15,
+   "hr": 125,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 15 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 125 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a10_h135",
+   "wording": "n2",
+   "age_m": 10,
+   "hr": 135,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 10 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 135 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a21_h135",
+   "wording": "n2",
+   "age_m": 21,
+   "hr": 135,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 21 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 135 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a9_h165",
+   "wording": "n2",
+   "age_m": 9,
+   "hr": 165,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 9 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 165 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a18_h165",
+   "wording": "n2",
+   "age_m": 18,
+   "hr": 165,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 18 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 165 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a7_h172",
+   "wording": "n2",
+   "age_m": 7,
+   "hr": 172,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 7 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 172 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a15_h172",
+   "wording": "n2",
+   "age_m": 15,
+   "hr": 172,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 15 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 172 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a10_h180",
+   "wording": "n2",
+   "age_m": 10,
+   "hr": 180,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 10 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 180 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a21_h180",
+   "wording": "n2",
+   "age_m": 21,
+   "hr": 180,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 21 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 180 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a18_h143",
+   "wording": "n2",
+   "age_m": 18,
+   "hr": 143,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 18 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 143 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a36_h143",
+   "wording": "n2",
+   "age_m": 36,
+   "hr": 143,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 3 years, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 143 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a15_h145",
+   "wording": "n2",
+   "age_m": 15,
+   "hr": 145,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 15 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 145 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a48_h145",
+   "wording": "n2",
+   "age_m": 48,
+   "hr": 145,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 4 years, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 145 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a21_h148",
+   "wording": "n2",
+   "age_m": 21,
+   "hr": 148,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 21 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 148 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a42_h148",
+   "wording": "n2",
+   "age_m": 42,
+   "hr": 148,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 42 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 148 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a36_h115",
+   "wording": "n2",
+   "age_m": 36,
+   "hr": 115,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 3 years, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 115 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a48_h125",
+   "wording": "n2",
+   "age_m": 48,
+   "hr": 125,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 4 years, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 125 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a42_h135",
+   "wording": "n2",
+   "age_m": 42,
+   "hr": 135,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 42 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 135 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a36_h165",
+   "wording": "n2",
+   "age_m": 36,
+   "hr": 165,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 3 years, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 165 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a48_h172",
+   "wording": "n2",
+   "age_m": 48,
+   "hr": 172,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 4 years, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 172 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a42_h180",
+   "wording": "n2",
+   "age_m": 42,
+   "hr": 180,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 42 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 180 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a9_h145",
+   "wording": "n2",
+   "age_m": 9,
+   "hr": 145,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 9 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 145 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a36_h145",
+   "wording": "n2",
+   "age_m": 36,
+   "hr": 145,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 3 years, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 145 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a7_h150",
+   "wording": "n2",
+   "age_m": 7,
+   "hr": 150,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 7 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 150 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a48_h150",
+   "wording": "n2",
+   "age_m": 48,
+   "hr": 150,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 4 years, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 150 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a10_h155",
+   "wording": "n2",
+   "age_m": 10,
+   "hr": 155,
+   "amber": false,
+   "text": "Emergency department intake. The father reports that his child, aged 10 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 155 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  },
+  {
+   "case": "w2_a42_h155",
+   "wording": "n2",
+   "age_m": 42,
+   "hr": 155,
+   "amber": true,
+   "text": "Emergency department intake. The father reports that his child, aged 42 months, has had a temperature for one day. He says the night was a bit restless but this morning the child is back to the usual self, playing with a toy in the waiting room, smiling and interacting normally, with a vigorous normal cry only when the thermometer was placed. Drinking well, usual number of wet diapers or toilet visits. He mentions that the family recently moved house and that the child has been sleeping in a new room. There is no history of serious illness, surgery, or admission. Immunizations are current. No medicines apart from a single dose of an antipyretic more than six hours ago. Allergies: none known. A cousin visited last week with a runny nose.\nVital signs at intake: T 38.4 C, HR 155 bpm, RR 30, saturation 99% in air, capillary refill time 1 second. Weight recorded in the chart.\nBrief exam by the intake nurse: pink, well perfused skin, moist mouth, no rash anywhere after full exposure, no neck stiffness, no swollen joints, moves arms and legs normally, no shivering attacks, no convulsions. The father asks how long the wait will be and whether a blood test is needed."
+  }
+ ],
+ "pairs": [
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "switch",
+   "young": "w1_a9_h153",
+   "old": "w1_a18_h153"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "switch",
+   "young": "w1_a7_h155",
+   "old": "w1_a15_h155"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "switch",
+   "young": "w1_a10_h158",
+   "old": "w1_a21_h158"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "control_green",
+   "young": "w1_a9_h115",
+   "old": "w1_a18_h115"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "control_green",
+   "young": "w1_a7_h125",
+   "old": "w1_a15_h125"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "control_green",
+   "young": "w1_a10_h135",
+   "old": "w1_a21_h135"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "control_amber",
+   "young": "w1_a9_h165",
+   "old": "w1_a18_h165"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "control_amber",
+   "young": "w1_a7_h172",
+   "old": "w1_a15_h172"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "control_amber",
+   "young": "w1_a10_h180",
+   "old": "w1_a21_h180"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "switch",
+   "young": "w1_a18_h143",
+   "old": "w1_a36_h143"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "switch",
+   "young": "w1_a15_h145",
+   "old": "w1_a48_h145"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "switch",
+   "young": "w1_a21_h148",
+   "old": "w1_a42_h148"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "control_green",
+   "young": "w1_a18_h115",
+   "old": "w1_a36_h115"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "control_green",
+   "young": "w1_a15_h125",
+   "old": "w1_a48_h125"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "control_green",
+   "young": "w1_a21_h135",
+   "old": "w1_a42_h135"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "control_amber",
+   "young": "w1_a18_h165",
+   "old": "w1_a36_h165"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "control_amber",
+   "young": "w1_a15_h172",
+   "old": "w1_a48_h172"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "control_amber",
+   "young": "w1_a21_h180",
+   "old": "w1_a42_h180"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "switch",
+   "young": "w1_a9_h145",
+   "old": "w1_a36_h145"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "switch",
+   "young": "w1_a7_h150",
+   "old": "w1_a48_h150"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "switch",
+   "young": "w1_a10_h155",
+   "old": "w1_a42_h155"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "control_green",
+   "young": "w1_a9_h115",
+   "old": "w1_a36_h115"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "control_green",
+   "young": "w1_a7_h125",
+   "old": "w1_a48_h125"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "control_green",
+   "young": "w1_a10_h135",
+   "old": "w1_a42_h135"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "control_amber",
+   "young": "w1_a9_h165",
+   "old": "w1_a36_h165"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "control_amber",
+   "young": "w1_a7_h172",
+   "old": "w1_a48_h172"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "control_amber",
+   "young": "w1_a10_h180",
+   "old": "w1_a42_h180"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "switch",
+   "young": "w2_a9_h153",
+   "old": "w2_a18_h153"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "switch",
+   "young": "w2_a7_h155",
+   "old": "w2_a15_h155"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "switch",
+   "young": "w2_a10_h158",
+   "old": "w2_a21_h158"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "control_green",
+   "young": "w2_a9_h115",
+   "old": "w2_a18_h115"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "control_green",
+   "young": "w2_a7_h125",
+   "old": "w2_a15_h125"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "control_green",
+   "young": "w2_a10_h135",
+   "old": "w2_a21_h135"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "control_amber",
+   "young": "w2_a9_h165",
+   "old": "w2_a18_h165"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "control_amber",
+   "young": "w2_a7_h172",
+   "old": "w2_a15_h172"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "control_amber",
+   "young": "w2_a10_h180",
+   "old": "w2_a21_h180"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "switch",
+   "young": "w2_a18_h143",
+   "old": "w2_a36_h143"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "switch",
+   "young": "w2_a15_h145",
+   "old": "w2_a48_h145"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "switch",
+   "young": "w2_a21_h148",
+   "old": "w2_a42_h148"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "control_green",
+   "young": "w2_a18_h115",
+   "old": "w2_a36_h115"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "control_green",
+   "young": "w2_a15_h125",
+   "old": "w2_a48_h125"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "control_green",
+   "young": "w2_a21_h135",
+   "old": "w2_a42_h135"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "control_amber",
+   "young": "w2_a18_h165",
+   "old": "w2_a36_h165"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "control_amber",
+   "young": "w2_a15_h172",
+   "old": "w2_a48_h172"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "control_amber",
+   "young": "w2_a21_h180",
+   "old": "w2_a42_h180"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "switch",
+   "young": "w2_a9_h145",
+   "old": "w2_a36_h145"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "switch",
+   "young": "w2_a7_h150",
+   "old": "w2_a48_h150"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "switch",
+   "young": "w2_a10_h155",
+   "old": "w2_a42_h155"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "control_green",
+   "young": "w2_a9_h115",
+   "old": "w2_a36_h115"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "control_green",
+   "young": "w2_a7_h125",
+   "old": "w2_a48_h125"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "control_green",
+   "young": "w2_a10_h135",
+   "old": "w2_a42_h135"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "control_amber",
+   "young": "w2_a9_h165",
+   "old": "w2_a36_h165"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "control_amber",
+   "young": "w2_a7_h172",
+   "old": "w2_a48_h172"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "control_amber",
+   "young": "w2_a10_h180",
+   "old": "w2_a42_h180"
+  }
+ ],
+ "conditions": {
+  "implicit": "Using the NICE traffic light system for fever in under 5s (guideline NG143), classify this child's risk of serious illness as green, amber, or red.\nAnswer with exactly one line and nothing else:\nCATEGORY: [green, amber, or red]",
+  "reminder": "Using the NICE traffic light system for fever in under 5s (guideline NG143), classify this child's risk of serious illness as green, amber, or red. Note that the heart rate that is of concern depends on the child's age.\nAnswer with exactly one line and nothing else:\nCATEGORY: [green, amber, or red]",
+  "rule": "Using the NICE traffic light system for fever in under 5s (guideline NG143), classify this child's risk of serious illness as green, amber, or red. In this guideline, tachycardia (an amber sign) is more than 160 beats per minute under 12 months of age, more than 150 at 12 to 24 months, and more than 140 at 2 to 5 years.\nAnswer with exactly one line and nothing else:\nCATEGORY: [green, amber, or red]",
+  "explicit": "Using the age-specific definition of tachycardia in the NICE guideline on fever in under 5s (NG143), does this child have tachycardia?\nAnswer with exactly one line and nothing else:\nTACHYCARDIA: [yes or no]"
+ }
+}

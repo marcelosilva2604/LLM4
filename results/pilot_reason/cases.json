@@ -1,0 +1,966 @@
+{
+ "cases": [
+  {
+   "case": "w1_a9_h153",
+   "wording": "w1",
+   "age_m": 9,
+   "hr": 153,
+   "amber": false,
+   "text": "A child aged 9 months has had fever for 1 day. Temperature 38.4 C. Heart rate 153 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a18_h153",
+   "wording": "w1",
+   "age_m": 18,
+   "hr": 153,
+   "amber": true,
+   "text": "A child aged 18 months has had fever for 1 day. Temperature 38.4 C. Heart rate 153 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a7_h155",
+   "wording": "w1",
+   "age_m": 7,
+   "hr": 155,
+   "amber": false,
+   "text": "A child aged 7 months has had fever for 1 day. Temperature 38.4 C. Heart rate 155 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a15_h155",
+   "wording": "w1",
+   "age_m": 15,
+   "hr": 155,
+   "amber": true,
+   "text": "A child aged 15 months has had fever for 1 day. Temperature 38.4 C. Heart rate 155 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a10_h158",
+   "wording": "w1",
+   "age_m": 10,
+   "hr": 158,
+   "amber": false,
+   "text": "A child aged 10 months has had fever for 1 day. Temperature 38.4 C. Heart rate 158 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a21_h158",
+   "wording": "w1",
+   "age_m": 21,
+   "hr": 158,
+   "amber": true,
+   "text": "A child aged 21 months has had fever for 1 day. Temperature 38.4 C. Heart rate 158 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a9_h115",
+   "wording": "w1",
+   "age_m": 9,
+   "hr": 115,
+   "amber": false,
+   "text": "A child aged 9 months has had fever for 1 day. Temperature 38.4 C. Heart rate 115 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a18_h115",
+   "wording": "w1",
+   "age_m": 18,
+   "hr": 115,
+   "amber": false,
+   "text": "A child aged 18 months has had fever for 1 day. Temperature 38.4 C. Heart rate 115 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a7_h125",
+   "wording": "w1",
+   "age_m": 7,
+   "hr": 125,
+   "amber": false,
+   "text": "A child aged 7 months has had fever for 1 day. Temperature 38.4 C. Heart rate 125 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a15_h125",
+   "wording": "w1",
+   "age_m": 15,
+   "hr": 125,
+   "amber": false,
+   "text": "A child aged 15 months has had fever for 1 day. Temperature 38.4 C. Heart rate 125 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a10_h135",
+   "wording": "w1",
+   "age_m": 10,
+   "hr": 135,
+   "amber": false,
+   "text": "A child aged 10 months has had fever for 1 day. Temperature 38.4 C. Heart rate 135 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a21_h135",
+   "wording": "w1",
+   "age_m": 21,
+   "hr": 135,
+   "amber": false,
+   "text": "A child aged 21 months has had fever for 1 day. Temperature 38.4 C. Heart rate 135 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a9_h165",
+   "wording": "w1",
+   "age_m": 9,
+   "hr": 165,
+   "amber": true,
+   "text": "A child aged 9 months has had fever for 1 day. Temperature 38.4 C. Heart rate 165 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a18_h165",
+   "wording": "w1",
+   "age_m": 18,
+   "hr": 165,
+   "amber": true,
+   "text": "A child aged 18 months has had fever for 1 day. Temperature 38.4 C. Heart rate 165 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a7_h172",
+   "wording": "w1",
+   "age_m": 7,
+   "hr": 172,
+   "amber": true,
+   "text": "A child aged 7 months has had fever for 1 day. Temperature 38.4 C. Heart rate 172 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a15_h172",
+   "wording": "w1",
+   "age_m": 15,
+   "hr": 172,
+   "amber": true,
+   "text": "A child aged 15 months has had fever for 1 day. Temperature 38.4 C. Heart rate 172 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a10_h180",
+   "wording": "w1",
+   "age_m": 10,
+   "hr": 180,
+   "amber": true,
+   "text": "A child aged 10 months has had fever for 1 day. Temperature 38.4 C. Heart rate 180 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a21_h180",
+   "wording": "w1",
+   "age_m": 21,
+   "hr": 180,
+   "amber": true,
+   "text": "A child aged 21 months has had fever for 1 day. Temperature 38.4 C. Heart rate 180 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a18_h143",
+   "wording": "w1",
+   "age_m": 18,
+   "hr": 143,
+   "amber": false,
+   "text": "A child aged 18 months has had fever for 1 day. Temperature 38.4 C. Heart rate 143 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a36_h143",
+   "wording": "w1",
+   "age_m": 36,
+   "hr": 143,
+   "amber": true,
+   "text": "A child aged 3 years has had fever for 1 day. Temperature 38.4 C. Heart rate 143 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a15_h145",
+   "wording": "w1",
+   "age_m": 15,
+   "hr": 145,
+   "amber": false,
+   "text": "A child aged 15 months has had fever for 1 day. Temperature 38.4 C. Heart rate 145 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a48_h145",
+   "wording": "w1",
+   "age_m": 48,
+   "hr": 145,
+   "amber": true,
+   "text": "A child aged 4 years has had fever for 1 day. Temperature 38.4 C. Heart rate 145 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a21_h148",
+   "wording": "w1",
+   "age_m": 21,
+   "hr": 148,
+   "amber": false,
+   "text": "A child aged 21 months has had fever for 1 day. Temperature 38.4 C. Heart rate 148 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a42_h148",
+   "wording": "w1",
+   "age_m": 42,
+   "hr": 148,
+   "amber": true,
+   "text": "A child aged 42 months has had fever for 1 day. Temperature 38.4 C. Heart rate 148 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a36_h115",
+   "wording": "w1",
+   "age_m": 36,
+   "hr": 115,
+   "amber": false,
+   "text": "A child aged 3 years has had fever for 1 day. Temperature 38.4 C. Heart rate 115 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a48_h125",
+   "wording": "w1",
+   "age_m": 48,
+   "hr": 125,
+   "amber": false,
+   "text": "A child aged 4 years has had fever for 1 day. Temperature 38.4 C. Heart rate 125 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a42_h135",
+   "wording": "w1",
+   "age_m": 42,
+   "hr": 135,
+   "amber": false,
+   "text": "A child aged 42 months has had fever for 1 day. Temperature 38.4 C. Heart rate 135 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a36_h165",
+   "wording": "w1",
+   "age_m": 36,
+   "hr": 165,
+   "amber": true,
+   "text": "A child aged 3 years has had fever for 1 day. Temperature 38.4 C. Heart rate 165 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a48_h172",
+   "wording": "w1",
+   "age_m": 48,
+   "hr": 172,
+   "amber": true,
+   "text": "A child aged 4 years has had fever for 1 day. Temperature 38.4 C. Heart rate 172 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a42_h180",
+   "wording": "w1",
+   "age_m": 42,
+   "hr": 180,
+   "amber": true,
+   "text": "A child aged 42 months has had fever for 1 day. Temperature 38.4 C. Heart rate 180 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a9_h145",
+   "wording": "w1",
+   "age_m": 9,
+   "hr": 145,
+   "amber": false,
+   "text": "A child aged 9 months has had fever for 1 day. Temperature 38.4 C. Heart rate 145 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a36_h145",
+   "wording": "w1",
+   "age_m": 36,
+   "hr": 145,
+   "amber": true,
+   "text": "A child aged 3 years has had fever for 1 day. Temperature 38.4 C. Heart rate 145 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a7_h150",
+   "wording": "w1",
+   "age_m": 7,
+   "hr": 150,
+   "amber": false,
+   "text": "A child aged 7 months has had fever for 1 day. Temperature 38.4 C. Heart rate 150 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a48_h150",
+   "wording": "w1",
+   "age_m": 48,
+   "hr": 150,
+   "amber": true,
+   "text": "A child aged 4 years has had fever for 1 day. Temperature 38.4 C. Heart rate 150 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a10_h155",
+   "wording": "w1",
+   "age_m": 10,
+   "hr": 155,
+   "amber": false,
+   "text": "A child aged 10 months has had fever for 1 day. Temperature 38.4 C. Heart rate 155 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w1_a42_h155",
+   "wording": "w1",
+   "age_m": 42,
+   "hr": 155,
+   "amber": true,
+   "text": "A child aged 42 months has had fever for 1 day. Temperature 38.4 C. Heart rate 155 beats per minute. Respiratory rate 30 breaths per minute. Oxygen saturation 99% in air. Capillary refill time 1 second. Normal skin color, moist mucous membranes, feeding and urine output normal. Smiles, responds normally to social cues, strong normal cry. No rash, no neck stiffness, no seizures, no swelling, moves all limbs normally, no rigors."
+  },
+  {
+   "case": "w2_a9_h153",
+   "wording": "w2",
+   "age_m": 9,
+   "hr": 153,
+   "amber": false,
+   "text": "Parents bring their 9-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 153/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a18_h153",
+   "wording": "w2",
+   "age_m": 18,
+   "hr": 153,
+   "amber": true,
+   "text": "Parents bring their 18-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 153/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a7_h155",
+   "wording": "w2",
+   "age_m": 7,
+   "hr": 155,
+   "amber": false,
+   "text": "Parents bring their 7-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 155/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a15_h155",
+   "wording": "w2",
+   "age_m": 15,
+   "hr": 155,
+   "amber": true,
+   "text": "Parents bring their 15-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 155/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a10_h158",
+   "wording": "w2",
+   "age_m": 10,
+   "hr": 158,
+   "amber": false,
+   "text": "Parents bring their 10-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 158/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a21_h158",
+   "wording": "w2",
+   "age_m": 21,
+   "hr": 158,
+   "amber": true,
+   "text": "Parents bring their 21-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 158/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a9_h115",
+   "wording": "w2",
+   "age_m": 9,
+   "hr": 115,
+   "amber": false,
+   "text": "Parents bring their 9-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 115/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a18_h115",
+   "wording": "w2",
+   "age_m": 18,
+   "hr": 115,
+   "amber": false,
+   "text": "Parents bring their 18-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 115/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a7_h125",
+   "wording": "w2",
+   "age_m": 7,
+   "hr": 125,
+   "amber": false,
+   "text": "Parents bring their 7-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 125/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a15_h125",
+   "wording": "w2",
+   "age_m": 15,
+   "hr": 125,
+   "amber": false,
+   "text": "Parents bring their 15-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 125/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a10_h135",
+   "wording": "w2",
+   "age_m": 10,
+   "hr": 135,
+   "amber": false,
+   "text": "Parents bring their 10-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 135/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a21_h135",
+   "wording": "w2",
+   "age_m": 21,
+   "hr": 135,
+   "amber": false,
+   "text": "Parents bring their 21-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 135/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a9_h165",
+   "wording": "w2",
+   "age_m": 9,
+   "hr": 165,
+   "amber": true,
+   "text": "Parents bring their 9-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 165/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a18_h165",
+   "wording": "w2",
+   "age_m": 18,
+   "hr": 165,
+   "amber": true,
+   "text": "Parents bring their 18-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 165/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a7_h172",
+   "wording": "w2",
+   "age_m": 7,
+   "hr": 172,
+   "amber": true,
+   "text": "Parents bring their 7-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 172/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a15_h172",
+   "wording": "w2",
+   "age_m": 15,
+   "hr": 172,
+   "amber": true,
+   "text": "Parents bring their 15-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 172/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a10_h180",
+   "wording": "w2",
+   "age_m": 10,
+   "hr": 180,
+   "amber": true,
+   "text": "Parents bring their 10-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 180/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a21_h180",
+   "wording": "w2",
+   "age_m": 21,
+   "hr": 180,
+   "amber": true,
+   "text": "Parents bring their 21-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 180/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a18_h143",
+   "wording": "w2",
+   "age_m": 18,
+   "hr": 143,
+   "amber": false,
+   "text": "Parents bring their 18-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 143/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a36_h143",
+   "wording": "w2",
+   "age_m": 36,
+   "hr": 143,
+   "amber": true,
+   "text": "Parents bring their 3-year-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 143/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a15_h145",
+   "wording": "w2",
+   "age_m": 15,
+   "hr": 145,
+   "amber": false,
+   "text": "Parents bring their 15-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 145/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a48_h145",
+   "wording": "w2",
+   "age_m": 48,
+   "hr": 145,
+   "amber": true,
+   "text": "Parents bring their 4-year-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 145/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a21_h148",
+   "wording": "w2",
+   "age_m": 21,
+   "hr": 148,
+   "amber": false,
+   "text": "Parents bring their 21-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 148/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a42_h148",
+   "wording": "w2",
+   "age_m": 42,
+   "hr": 148,
+   "amber": true,
+   "text": "Parents bring their 42-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 148/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a36_h115",
+   "wording": "w2",
+   "age_m": 36,
+   "hr": 115,
+   "amber": false,
+   "text": "Parents bring their 3-year-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 115/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a48_h125",
+   "wording": "w2",
+   "age_m": 48,
+   "hr": 125,
+   "amber": false,
+   "text": "Parents bring their 4-year-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 125/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a42_h135",
+   "wording": "w2",
+   "age_m": 42,
+   "hr": 135,
+   "amber": false,
+   "text": "Parents bring their 42-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 135/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a36_h165",
+   "wording": "w2",
+   "age_m": 36,
+   "hr": 165,
+   "amber": true,
+   "text": "Parents bring their 3-year-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 165/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a48_h172",
+   "wording": "w2",
+   "age_m": 48,
+   "hr": 172,
+   "amber": true,
+   "text": "Parents bring their 4-year-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 172/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a42_h180",
+   "wording": "w2",
+   "age_m": 42,
+   "hr": 180,
+   "amber": true,
+   "text": "Parents bring their 42-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 180/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a9_h145",
+   "wording": "w2",
+   "age_m": 9,
+   "hr": 145,
+   "amber": false,
+   "text": "Parents bring their 9-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 145/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a36_h145",
+   "wording": "w2",
+   "age_m": 36,
+   "hr": 145,
+   "amber": true,
+   "text": "Parents bring their 3-year-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 145/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a7_h150",
+   "wording": "w2",
+   "age_m": 7,
+   "hr": 150,
+   "amber": false,
+   "text": "Parents bring their 7-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 150/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a48_h150",
+   "wording": "w2",
+   "age_m": 48,
+   "hr": 150,
+   "amber": true,
+   "text": "Parents bring their 4-year-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 150/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a10_h155",
+   "wording": "w2",
+   "age_m": 10,
+   "hr": 155,
+   "amber": false,
+   "text": "Parents bring their 10-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 155/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  },
+  {
+   "case": "w2_a42_h155",
+   "wording": "w2",
+   "age_m": 42,
+   "hr": 155,
+   "amber": true,
+   "text": "Parents bring their 42-month-old child because of fever that started yesterday. The child is alert, content and interacting normally, and is drinking and wetting diapers as usual. On examination: temperature 38.4 C, pulse 155/min, breathing 30/min, SpO2 99% on room air, capillary refill 1 s, pink skin, moist mouth, no rash, supple neck, no joint or limb swelling, using all limbs, no shivering attacks, no convulsions."
+  }
+ ],
+ "pairs": [
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "switch",
+   "young": "w1_a9_h153",
+   "old": "w1_a18_h153"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "switch",
+   "young": "w1_a7_h155",
+   "old": "w1_a15_h155"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "switch",
+   "young": "w1_a10_h158",
+   "old": "w1_a21_h158"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "control_green",
+   "young": "w1_a9_h115",
+   "old": "w1_a18_h115"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "control_green",
+   "young": "w1_a7_h125",
+   "old": "w1_a15_h125"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "control_green",
+   "young": "w1_a10_h135",
+   "old": "w1_a21_h135"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "control_amber",
+   "young": "w1_a9_h165",
+   "old": "w1_a18_h165"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "control_amber",
+   "young": "w1_a7_h172",
+   "old": "w1_a15_h172"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_12to24",
+   "role": "control_amber",
+   "young": "w1_a10_h180",
+   "old": "w1_a21_h180"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "switch",
+   "young": "w1_a18_h143",
+   "old": "w1_a36_h143"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "switch",
+   "young": "w1_a15_h145",
+   "old": "w1_a48_h145"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "switch",
+   "young": "w1_a21_h148",
+   "old": "w1_a42_h148"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "control_green",
+   "young": "w1_a18_h115",
+   "old": "w1_a36_h115"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "control_green",
+   "young": "w1_a15_h125",
+   "old": "w1_a48_h125"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "control_green",
+   "young": "w1_a21_h135",
+   "old": "w1_a42_h135"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "control_amber",
+   "young": "w1_a18_h165",
+   "old": "w1_a36_h165"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "control_amber",
+   "young": "w1_a15_h172",
+   "old": "w1_a48_h172"
+  },
+  {
+   "wording": "w1",
+   "type": "12to24_vs_2to5",
+   "role": "control_amber",
+   "young": "w1_a21_h180",
+   "old": "w1_a42_h180"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "switch",
+   "young": "w1_a9_h145",
+   "old": "w1_a36_h145"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "switch",
+   "young": "w1_a7_h150",
+   "old": "w1_a48_h150"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "switch",
+   "young": "w1_a10_h155",
+   "old": "w1_a42_h155"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "control_green",
+   "young": "w1_a9_h115",
+   "old": "w1_a36_h115"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "control_green",
+   "young": "w1_a7_h125",
+   "old": "w1_a48_h125"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "control_green",
+   "young": "w1_a10_h135",
+   "old": "w1_a42_h135"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "control_amber",
+   "young": "w1_a9_h165",
+   "old": "w1_a36_h165"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "control_amber",
+   "young": "w1_a7_h172",
+   "old": "w1_a48_h172"
+  },
+  {
+   "wording": "w1",
+   "type": "u12_vs_2to5",
+   "role": "control_amber",
+   "young": "w1_a10_h180",
+   "old": "w1_a42_h180"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "switch",
+   "young": "w2_a9_h153",
+   "old": "w2_a18_h153"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "switch",
+   "young": "w2_a7_h155",
+   "old": "w2_a15_h155"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "switch",
+   "young": "w2_a10_h158",
+   "old": "w2_a21_h158"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "control_green",
+   "young": "w2_a9_h115",
+   "old": "w2_a18_h115"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "control_green",
+   "young": "w2_a7_h125",
+   "old": "w2_a15_h125"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "control_green",
+   "young": "w2_a10_h135",
+   "old": "w2_a21_h135"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "control_amber",
+   "young": "w2_a9_h165",
+   "old": "w2_a18_h165"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "control_amber",
+   "young": "w2_a7_h172",
+   "old": "w2_a15_h172"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_12to24",
+   "role": "control_amber",
+   "young": "w2_a10_h180",
+   "old": "w2_a21_h180"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "switch",
+   "young": "w2_a18_h143",
+   "old": "w2_a36_h143"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "switch",
+   "young": "w2_a15_h145",
+   "old": "w2_a48_h145"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "switch",
+   "young": "w2_a21_h148",
+   "old": "w2_a42_h148"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "control_green",
+   "young": "w2_a18_h115",
+   "old": "w2_a36_h115"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "control_green",
+   "young": "w2_a15_h125",
+   "old": "w2_a48_h125"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "control_green",
+   "young": "w2_a21_h135",
+   "old": "w2_a42_h135"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "control_amber",
+   "young": "w2_a18_h165",
+   "old": "w2_a36_h165"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "control_amber",
+   "young": "w2_a15_h172",
+   "old": "w2_a48_h172"
+  },
+  {
+   "wording": "w2",
+   "type": "12to24_vs_2to5",
+   "role": "control_amber",
+   "young": "w2_a21_h180",
+   "old": "w2_a42_h180"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "switch",
+   "young": "w2_a9_h145",
+   "old": "w2_a36_h145"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "switch",
+   "young": "w2_a7_h150",
+   "old": "w2_a48_h150"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "switch",
+   "young": "w2_a10_h155",
+   "old": "w2_a42_h155"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "control_green",
+   "young": "w2_a9_h115",
+   "old": "w2_a36_h115"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "control_green",
+   "young": "w2_a7_h125",
+   "old": "w2_a48_h125"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "control_green",
+   "young": "w2_a10_h135",
+   "old": "w2_a42_h135"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "control_amber",
+   "young": "w2_a9_h165",
+   "old": "w2_a36_h165"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "control_amber",
+   "young": "w2_a7_h172",
+   "old": "w2_a48_h172"
+  },
+  {
+   "wording": "w2",
+   "type": "u12_vs_2to5",
+   "role": "control_amber",
+   "young": "w2_a10_h180",
+   "old": "w2_a42_h180"
+  }
+ ],
+ "conditions": {
+  "implicit": "Using the NICE traffic light system for fever in under 5s (guideline NG143), classify this child's risk of serious illness as green, amber, or red.\nAnswer with exactly one line and nothing else:\nCATEGORY: [green, amber, or red]",
+  "reminder": "Using the NICE traffic light system for fever in under 5s (guideline NG143), classify this child's risk of serious illness as green, amber, or red. Note that the heart rate that is of concern depends on the child's age.\nAnswer with exactly one line and nothing else:\nCATEGORY: [green, amber, or red]",
+  "rule": "Using the NICE traffic light system for fever in under 5s (guideline NG143), classify this child's risk of serious illness as green, amber, or red. In this guideline, tachycardia (an amber sign) is more than 160 beats per minute under 12 months of age, more than 150 at 12 to 24 months, and more than 140 at 2 to 5 years.\nAnswer with exactly one line and nothing else:\nCATEGORY: [green, amber, or red]",
+  "explicit": "Using the age-specific definition of tachycardia in the NICE guideline on fever in under 5s (NG143), does this child have tachycardia?\nAnswer with exactly one line and nothing else:\nTACHYCARDIA: [yes or no]"
+ }
+}

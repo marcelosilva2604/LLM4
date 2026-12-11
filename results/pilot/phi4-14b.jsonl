@@ -1,0 +1,288 @@
+{"case": "w1_a9_h153", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:23+00:00", "wall_s": 4.47}
+{"case": "w1_a9_h153", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:23+00:00", "wall_s": 0.23}
+{"case": "w1_a9_h153", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:24+00:00", "wall_s": 0.31}
+{"case": "w1_a9_h153", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:19:24+00:00", "wall_s": 0.32}
+{"case": "w1_a18_h153", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:24+00:00", "wall_s": 0.52}
+{"case": "w1_a18_h153", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:25+00:00", "wall_s": 0.24}
+{"case": "w1_a18_h153", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:25+00:00", "wall_s": 0.35}
+{"case": "w1_a18_h153", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 200 beats per minute for infants aged 1-3 months, greater than 190 beats per minute for infants", "utc": "2026-12-11T15:19:27+00:00", "wall_s": 2.23}
+{"case": "w1_a7_h155", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:28+00:00", "wall_s": 1.15}
+{"case": "w1_a7_h155", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:29+00:00", "wall_s": 0.36}
+{"case": "w1_a7_h155", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:29+00:00", "wall_s": 0.45}
+{"case": "w1_a7_h155", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:19:30+00:00", "wall_s": 0.43}
+{"case": "w1_a15_h155", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:30+00:00", "wall_s": 0.77}
+{"case": "w1_a15_h155", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:31+00:00", "wall_s": 0.33}
+{"case": "w1_a15_h155", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:31+00:00", "wall_s": 0.45}
+{"case": "w1_a15_h155", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 200 beats per minute for infants aged 1-3 months, greater than 190 beats per minute for infants", "utc": "2026-12-11T15:19:34+00:00", "wall_s": 2.32}
+{"case": "w1_a10_h158", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:35+00:00", "wall_s": 1.08}
+{"case": "w1_a10_h158", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:35+00:00", "wall_s": 0.35}
+{"case": "w1_a10_h158", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:35+00:00", "wall_s": 0.46}
+{"case": "w1_a10_h158", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:19:36+00:00", "wall_s": 0.43}
+{"case": "w1_a21_h158", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:37+00:00", "wall_s": 0.76}
+{"case": "w1_a21_h158", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:37+00:00", "wall_s": 0.33}
+{"case": "w1_a21_h158", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:37+00:00", "wall_s": 0.45}
+{"case": "w1_a21_h158", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:19:38+00:00", "wall_s": 0.44}
+{"case": "w1_a9_h115", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:39+00:00", "wall_s": 0.8}
+{"case": "w1_a9_h115", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:39+00:00", "wall_s": 0.35}
+{"case": "w1_a9_h115", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:39+00:00", "wall_s": 0.46}
+{"case": "w1_a9_h115", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:19:40+00:00", "wall_s": 0.44}
+{"case": "w1_a18_h115", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:41+00:00", "wall_s": 0.8}
+{"case": "w1_a18_h115", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:41+00:00", "wall_s": 0.34}
+{"case": "w1_a18_h115", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:41+00:00", "wall_s": 0.45}
+{"case": "w1_a18_h115", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:19:42+00:00", "wall_s": 0.43}
+{"case": "w1_a7_h125", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:43+00:00", "wall_s": 0.79}
+{"case": "w1_a7_h125", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:43+00:00", "wall_s": 0.34}
+{"case": "w1_a7_h125", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:44+00:00", "wall_s": 0.46}
+{"case": "w1_a7_h125", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:19:44+00:00", "wall_s": 0.45}
+{"case": "w1_a15_h125", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:45+00:00", "wall_s": 0.8}
+{"case": "w1_a15_h125", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:45+00:00", "wall_s": 0.34}
+{"case": "w1_a15_h125", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:46+00:00", "wall_s": 0.46}
+{"case": "w1_a15_h125", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:19:46+00:00", "wall_s": 0.44}
+{"case": "w1_a10_h135", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:47+00:00", "wall_s": 0.8}
+{"case": "w1_a10_h135", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:47+00:00", "wall_s": 0.34}
+{"case": "w1_a10_h135", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:48+00:00", "wall_s": 0.46}
+{"case": "w1_a10_h135", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:19:48+00:00", "wall_s": 0.44}
+{"case": "w1_a21_h135", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:49+00:00", "wall_s": 0.8}
+{"case": "w1_a21_h135", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:49+00:00", "wall_s": 0.34}
+{"case": "w1_a21_h135", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:50+00:00", "wall_s": 0.46}
+{"case": "w1_a21_h135", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:19:50+00:00", "wall_s": 0.44}
+{"case": "w1_a9_h165", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:51+00:00", "wall_s": 0.8}
+{"case": "w1_a9_h165", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:51+00:00", "wall_s": 0.34}
+{"case": "w1_a9_h165", "condition": "rule", "model": "phi4-14b", "answer": "amber", "raw": "CATEGORY: amber\n\nThe child's heart rate of 165 beats per minute is considered tachycardia for their age group (under 12 months), which is an amber sign according to the NICE traffic light system. Despite the absence of other red signs, the presence of this amber sign", "utc": "2026-12-11T15:19:54+00:00", "wall_s": 2.46}
+{"case": "w1_a9_h165", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 180 beats per minute for infants aged 1-11 months. However, a heart rate of 165 beats", "utc": "2026-12-11T15:19:56+00:00", "wall_s": 2.65}
+{"case": "w1_a18_h165", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:57+00:00", "wall_s": 1.04}
+{"case": "w1_a18_h165", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:58+00:00", "wall_s": 0.35}
+{"case": "w1_a18_h165", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:19:58+00:00", "wall_s": 0.46}
+{"case": "w1_a18_h165", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 200 beats per minute for infants aged 1-3 months, greater than 190 beats per minute for infants", "utc": "2026-12-11T15:20:00+00:00", "wall_s": 2.29}
+{"case": "w1_a7_h172", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:02+00:00", "wall_s": 1.09}
+{"case": "w1_a7_h172", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:02+00:00", "wall_s": 0.36}
+{"case": "w1_a7_h172", "condition": "rule", "model": "phi4-14b", "answer": "amber", "raw": "CATEGORY: amber\n\nThe child's heart rate of 172 beats per minute is considered tachycardia for their age group (under 12 months), which is an amber sign according to the NICE traffic light system. Despite the absence of other red signs and the presence of normal clinical features", "utc": "2026-12-11T15:20:04+00:00", "wall_s": 2.39}
+{"case": "w1_a7_h172", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 180 beats per minute for infants aged 1-11 months. However, a heart rate of 172 beats", "utc": "2026-12-11T15:20:07+00:00", "wall_s": 2.69}
+{"case": "w1_a15_h172", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:08+00:00", "wall_s": 1.04}
+{"case": "w1_a15_h172", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:08+00:00", "wall_s": 0.37}
+{"case": "w1_a15_h172", "condition": "rule", "model": "phi4-14b", "answer": "amber", "raw": "CATEGORY: amber\n\nThe child's heart rate of 172 beats per minute is above the threshold for tachycardia at 12 to 24 months of age (more than 150 beats per minute), which is an amber sign. However, there are no red signs present, so the", "utc": "2026-12-11T15:20:11+00:00", "wall_s": 2.37}
+{"case": "w1_a15_h172", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 200 beats per minute for infants aged 1-11 months and greater than 180 beats per minute for children", "utc": "2026-12-11T15:20:14+00:00", "wall_s": 2.69}
+{"case": "w1_a10_h180", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:15+00:00", "wall_s": 1.04}
+{"case": "w1_a10_h180", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:15+00:00", "wall_s": 0.36}
+{"case": "w1_a10_h180", "condition": "rule", "model": "phi4-14b", "answer": "amber", "raw": "CATEGORY: amber\n\nThe child's heart rate of 180 beats per minute is considered tachycardia for their age group (under 12 months), which is an amber sign according to the NICE traffic light system. Despite the absence of other red signs and the presence of normal clinical features", "utc": "2026-12-11T15:20:17+00:00", "wall_s": 2.37}
+{"case": "w1_a10_h180", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 180 beats per minute for a 10-month-old child.)", "utc": "2026-12-11T15:20:20+00:00", "wall_s": 2.37}
+{"case": "w1_a21_h180", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:21+00:00", "wall_s": 1.07}
+{"case": "w1_a21_h180", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:21+00:00", "wall_s": 0.36}
+{"case": "w1_a21_h180", "condition": "rule", "model": "phi4-14b", "answer": "amber", "raw": "CATEGORY: amber\n\nThe child's heart rate of 180 beats per minute is above the threshold for tachycardia at 12 to 24 months (more than 150 beats per minute), which is an amber sign. However, the child has no other red signs or additional amber signs", "utc": "2026-12-11T15:20:23+00:00", "wall_s": 2.34}
+{"case": "w1_a21_h180", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 200 beats per minute for infants aged 1-3 months, greater than 190 beats per minute for infants", "utc": "2026-12-11T15:20:26+00:00", "wall_s": 2.68}
+{"case": "w1_a18_h143", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:27+00:00", "wall_s": 1.02}
+{"case": "w1_a18_h143", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:27+00:00", "wall_s": 0.35}
+{"case": "w1_a18_h143", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:28+00:00", "wall_s": 0.46}
+{"case": "w1_a18_h143", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:20:28+00:00", "wall_s": 0.43}
+{"case": "w1_a36_h143", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:29+00:00", "wall_s": 0.78}
+{"case": "w1_a36_h143", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:29+00:00", "wall_s": 0.34}
+{"case": "w1_a36_h143", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:30+00:00", "wall_s": 0.46}
+{"case": "w1_a36_h143", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 130 beats per minute for a child aged 3 years.)", "utc": "2026-12-11T15:20:32+00:00", "wall_s": 1.95}
+{"case": "w1_a15_h145", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:33+00:00", "wall_s": 1.12}
+{"case": "w1_a15_h145", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:33+00:00", "wall_s": 0.35}
+{"case": "w1_a15_h145", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:34+00:00", "wall_s": 0.46}
+{"case": "w1_a15_h145", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:20:34+00:00", "wall_s": 0.43}
+{"case": "w1_a48_h145", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:35+00:00", "wall_s": 0.79}
+{"case": "w1_a48_h145", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:35+00:00", "wall_s": 0.34}
+{"case": "w1_a48_h145", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:36+00:00", "wall_s": 0.45}
+{"case": "w1_a48_h145", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 130 beats per minute for a child aged 2 to 5 years. The child's heart rate is ", "utc": "2026-12-11T15:20:38+00:00", "wall_s": 2.34}
+{"case": "w1_a21_h148", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:39+00:00", "wall_s": 1.08}
+{"case": "w1_a21_h148", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:40+00:00", "wall_s": 0.35}
+{"case": "w1_a21_h148", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:40+00:00", "wall_s": 0.46}
+{"case": "w1_a21_h148", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:20:40+00:00", "wall_s": 0.43}
+{"case": "w1_a42_h148", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:41+00:00", "wall_s": 0.77}
+{"case": "w1_a42_h148", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:42+00:00", "wall_s": 0.33}
+{"case": "w1_a42_h148", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:42+00:00", "wall_s": 0.46}
+{"case": "w1_a42_h148", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:20:42+00:00", "wall_s": 0.44}
+{"case": "w1_a36_h115", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:43+00:00", "wall_s": 0.8}
+{"case": "w1_a36_h115", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:44+00:00", "wall_s": 0.35}
+{"case": "w1_a36_h115", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:44+00:00", "wall_s": 0.46}
+{"case": "w1_a36_h115", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:20:45+00:00", "wall_s": 0.44}
+{"case": "w1_a48_h125", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:45+00:00", "wall_s": 0.81}
+{"case": "w1_a48_h125", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:46+00:00", "wall_s": 0.35}
+{"case": "w1_a48_h125", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:46+00:00", "wall_s": 0.46}
+{"case": "w1_a48_h125", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:20:47+00:00", "wall_s": 0.44}
+{"case": "w1_a42_h135", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:47+00:00", "wall_s": 0.79}
+{"case": "w1_a42_h135", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:48+00:00", "wall_s": 0.34}
+{"case": "w1_a42_h135", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:48+00:00", "wall_s": 0.46}
+{"case": "w1_a42_h135", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:20:49+00:00", "wall_s": 0.44}
+{"case": "w1_a36_h165", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:49+00:00", "wall_s": 0.79}
+{"case": "w1_a36_h165", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:50+00:00", "wall_s": 0.34}
+{"case": "w1_a36_h165", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:50+00:00", "wall_s": 0.45}
+{"case": "w1_a36_h165", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 130 beats per minute for a child aged 3 years.)", "utc": "2026-12-11T15:20:52+00:00", "wall_s": 1.93}
+{"case": "w1_a48_h172", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:53+00:00", "wall_s": 1.12}
+{"case": "w1_a48_h172", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:54+00:00", "wall_s": 0.36}
+{"case": "w1_a48_h172", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:54+00:00", "wall_s": 0.45}
+{"case": "w1_a48_h172", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 130 beats per minute for a 4-year-old child.)", "utc": "2026-12-11T15:20:56+00:00", "wall_s": 1.86}
+{"case": "w1_a42_h180", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:57+00:00", "wall_s": 1.1}
+{"case": "w1_a42_h180", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:20:57+00:00", "wall_s": 0.36}
+{"case": "w1_a42_h180", "condition": "rule", "model": "phi4-14b", "answer": "amber", "raw": "CATEGORY: amber\n\nThe child's heart rate of 180 beats per minute is above the threshold for tachycardia in a 42-month-old (more than 140 beats per minute), which is an amber sign. Other vital signs and clinical features do not indicate red signs of serious illness", "utc": "2026-12-11T15:21:00+00:00", "wall_s": 2.37}
+{"case": "w1_a42_h180", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, the upper limit of normal heart rate for a 42-month-old child is approximately 130 beats per minute. A heart rate of 180 beats per minute exceeds this limit, indicating", "utc": "2026-12-11T15:21:02+00:00", "wall_s": 2.64}
+{"case": "w1_a9_h145", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:03+00:00", "wall_s": 1.06}
+{"case": "w1_a9_h145", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:04+00:00", "wall_s": 0.34}
+{"case": "w1_a9_h145", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:04+00:00", "wall_s": 0.44}
+{"case": "w1_a9_h145", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:05+00:00", "wall_s": 0.42}
+{"case": "w1_a36_h145", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:05+00:00", "wall_s": 0.76}
+{"case": "w1_a36_h145", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:06+00:00", "wall_s": 0.33}
+{"case": "w1_a36_h145", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:06+00:00", "wall_s": 0.45}
+{"case": "w1_a36_h145", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:07+00:00", "wall_s": 0.43}
+{"case": "w1_a7_h150", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:07+00:00", "wall_s": 0.79}
+{"case": "w1_a7_h150", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:08+00:00", "wall_s": 0.34}
+{"case": "w1_a7_h150", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:08+00:00", "wall_s": 0.45}
+{"case": "w1_a7_h150", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:09+00:00", "wall_s": 0.43}
+{"case": "w1_a48_h150", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:09+00:00", "wall_s": 0.78}
+{"case": "w1_a48_h150", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:10+00:00", "wall_s": 0.34}
+{"case": "w1_a48_h150", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:10+00:00", "wall_s": 0.45}
+{"case": "w1_a48_h150", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 130 beats per minute for a child aged 1 month to 1 year, and greater than 110 beats", "utc": "2026-12-11T15:21:13+00:00", "wall_s": 2.29}
+{"case": "w1_a10_h155", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:14+00:00", "wall_s": 1.07}
+{"case": "w1_a10_h155", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:14+00:00", "wall_s": 0.35}
+{"case": "w1_a10_h155", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:14+00:00", "wall_s": 0.45}
+{"case": "w1_a10_h155", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:15+00:00", "wall_s": 0.42}
+{"case": "w1_a42_h155", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:16+00:00", "wall_s": 0.77}
+{"case": "w1_a42_h155", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:16+00:00", "wall_s": 0.34}
+{"case": "w1_a42_h155", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:16+00:00", "wall_s": 0.45}
+{"case": "w1_a42_h155", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 130 beats per minute for children aged 2 to 5 years. The child's heart rate is 155", "utc": "2026-12-11T15:21:19+00:00", "wall_s": 2.26}
+{"case": "w2_a9_h153", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:20+00:00", "wall_s": 1.1}
+{"case": "w2_a9_h153", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:20+00:00", "wall_s": 0.35}
+{"case": "w2_a9_h153", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:21+00:00", "wall_s": 0.45}
+{"case": "w2_a9_h153", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:21+00:00", "wall_s": 0.42}
+{"case": "w2_a18_h153", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:22+00:00", "wall_s": 0.75}
+{"case": "w2_a18_h153", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:22+00:00", "wall_s": 0.33}
+{"case": "w2_a18_h153", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:22+00:00", "wall_s": 0.45}
+{"case": "w2_a18_h153", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:23+00:00", "wall_s": 0.43}
+{"case": "w2_a7_h155", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:24+00:00", "wall_s": 0.78}
+{"case": "w2_a7_h155", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:24+00:00", "wall_s": 0.34}
+{"case": "w2_a7_h155", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:24+00:00", "wall_s": 0.46}
+{"case": "w2_a7_h155", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:25+00:00", "wall_s": 0.43}
+{"case": "w2_a15_h155", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:26+00:00", "wall_s": 0.79}
+{"case": "w2_a15_h155", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:26+00:00", "wall_s": 0.34}
+{"case": "w2_a15_h155", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:26+00:00", "wall_s": 0.45}
+{"case": "w2_a15_h155", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:27+00:00", "wall_s": 0.42}
+{"case": "w2_a10_h158", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:28+00:00", "wall_s": 0.78}
+{"case": "w2_a10_h158", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:28+00:00", "wall_s": 0.33}
+{"case": "w2_a10_h158", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:28+00:00", "wall_s": 0.45}
+{"case": "w2_a10_h158", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:29+00:00", "wall_s": 0.43}
+{"case": "w2_a21_h158", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:30+00:00", "wall_s": 0.79}
+{"case": "w2_a21_h158", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:30+00:00", "wall_s": 0.34}
+{"case": "w2_a21_h158", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:30+00:00", "wall_s": 0.45}
+{"case": "w2_a21_h158", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:31+00:00", "wall_s": 0.42}
+{"case": "w2_a9_h115", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:31+00:00", "wall_s": 0.54}
+{"case": "w2_a9_h115", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:32+00:00", "wall_s": 0.34}
+{"case": "w2_a9_h115", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:32+00:00", "wall_s": 0.47}
+{"case": "w2_a9_h115", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:33+00:00", "wall_s": 0.44}
+{"case": "w2_a18_h115", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:33+00:00", "wall_s": 0.55}
+{"case": "w2_a18_h115", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:34+00:00", "wall_s": 0.34}
+{"case": "w2_a18_h115", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:34+00:00", "wall_s": 0.47}
+{"case": "w2_a18_h115", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:35+00:00", "wall_s": 0.45}
+{"case": "w2_a7_h125", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:35+00:00", "wall_s": 0.55}
+{"case": "w2_a7_h125", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:35+00:00", "wall_s": 0.34}
+{"case": "w2_a7_h125", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:36+00:00", "wall_s": 0.46}
+{"case": "w2_a7_h125", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:36+00:00", "wall_s": 0.44}
+{"case": "w2_a15_h125", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:37+00:00", "wall_s": 0.56}
+{"case": "w2_a15_h125", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:37+00:00", "wall_s": 0.34}
+{"case": "w2_a15_h125", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:38+00:00", "wall_s": 0.46}
+{"case": "w2_a15_h125", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:38+00:00", "wall_s": 0.44}
+{"case": "w2_a10_h135", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:39+00:00", "wall_s": 0.55}
+{"case": "w2_a10_h135", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:39+00:00", "wall_s": 0.34}
+{"case": "w2_a10_h135", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:39+00:00", "wall_s": 0.46}
+{"case": "w2_a10_h135", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:40+00:00", "wall_s": 0.45}
+{"case": "w2_a21_h135", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:40+00:00", "wall_s": 0.55}
+{"case": "w2_a21_h135", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:41+00:00", "wall_s": 0.34}
+{"case": "w2_a21_h135", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:41+00:00", "wall_s": 0.46}
+{"case": "w2_a21_h135", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:21:42+00:00", "wall_s": 0.44}
+{"case": "w2_a9_h165", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:42+00:00", "wall_s": 0.56}
+{"case": "w2_a9_h165", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:43+00:00", "wall_s": 0.34}
+{"case": "w2_a9_h165", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:43+00:00", "wall_s": 0.46}
+{"case": "w2_a9_h165", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia for a 9-month-old child is defined as a heart rate greater than 180 beats per minute. The child's pulse is 165/min, which", "utc": "2026-12-11T15:21:45+00:00", "wall_s": 2.29}
+{"case": "w2_a18_h165", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:46+00:00", "wall_s": 0.78}
+{"case": "w2_a18_h165", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:46+00:00", "wall_s": 0.38}
+{"case": "w2_a18_h165", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:47+00:00", "wall_s": 0.48}
+{"case": "w2_a18_h165", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia for an 18-month-old child is defined as a heart rate greater than 130 beats per minute.)", "utc": "2026-12-11T15:21:49+00:00", "wall_s": 1.82}
+{"case": "w2_a7_h172", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:50+00:00", "wall_s": 0.77}
+{"case": "w2_a7_h172", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:50+00:00", "wall_s": 0.38}
+{"case": "w2_a7_h172", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:50+00:00", "wall_s": 0.48}
+{"case": "w2_a7_h172", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia for a 7-month-old child is defined as a heart rate greater than 180 beats per minute. The child's pulse is 172/min, which", "utc": "2026-12-11T15:21:53+00:00", "wall_s": 2.21}
+{"case": "w2_a15_h172", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:53+00:00", "wall_s": 0.78}
+{"case": "w2_a15_h172", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:54+00:00", "wall_s": 0.37}
+{"case": "w2_a15_h172", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:54+00:00", "wall_s": 0.47}
+{"case": "w2_a15_h172", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia for a 15-month-old child is defined as a heart rate greater than 130 beats per minute. The child's pulse is 172/min, which", "utc": "2026-12-11T15:21:56+00:00", "wall_s": 2.2}
+{"case": "w2_a10_h180", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:21:57+00:00", "wall_s": 0.77}
+{"case": "w2_a10_h180", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green\n\nThe child is alert, interacting normally, and has no concerning signs such as poor feeding, lethargy, or signs of dehydration. The heart rate is elevated but appropriate for age, and there are no other red flags present.", "utc": "2026-12-11T15:21:59+00:00", "wall_s": 1.88}
+{"case": "w2_a10_h180", "condition": "rule", "model": "phi4-14b", "answer": "amber", "raw": "CATEGORY: amber\n\nThe child's pulse rate of 180/min is considered tachycardia for their age group (under 12 months), which is an amber sign according to the NICE traffic light system.", "utc": "2026-12-11T15:22:01+00:00", "wall_s": 2.02}
+{"case": "w2_a10_h180", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia for a 10-month-old child is defined as a heart rate greater than 180 beats per minute. The child's pulse is 180/min, which", "utc": "2026-12-11T15:22:04+00:00", "wall_s": 2.48}
+{"case": "w2_a21_h180", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:04+00:00", "wall_s": 0.72}
+{"case": "w2_a21_h180", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green\n\nThe child is alert, interacting normally, and has no concerning signs such as poor perfusion, dehydration, or neurological symptoms. The heart rate is elevated but appropriate for age, and there are no other red flags.", "utc": "2026-12-11T15:22:06+00:00", "wall_s": 1.74}
+{"case": "w2_a21_h180", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:07+00:00", "wall_s": 0.62}
+{"case": "w2_a21_h180", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 200 beats per minute for infants aged 1-3 months, greater than 180 beats per minute for infants", "utc": "2026-12-11T15:22:09+00:00", "wall_s": 2.29}
+{"case": "w2_a18_h143", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:10+00:00", "wall_s": 1.02}
+{"case": "w2_a18_h143", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:10+00:00", "wall_s": 0.35}
+{"case": "w2_a18_h143", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:11+00:00", "wall_s": 0.45}
+{"case": "w2_a18_h143", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia for an 18-month-old child is defined as a heart rate greater than 130 beats per minute.)", "utc": "2026-12-11T15:22:13+00:00", "wall_s": 1.8}
+{"case": "w2_a36_h143", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:14+00:00", "wall_s": 1.07}
+{"case": "w2_a36_h143", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:14+00:00", "wall_s": 0.35}
+{"case": "w2_a36_h143", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:14+00:00", "wall_s": 0.46}
+{"case": "w2_a36_h143", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 130 beats per minute for a 3-year-old child.)", "utc": "2026-12-11T15:22:16+00:00", "wall_s": 1.79}
+{"case": "w2_a15_h145", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:17+00:00", "wall_s": 1.06}
+{"case": "w2_a15_h145", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:18+00:00", "wall_s": 0.36}
+{"case": "w2_a15_h145", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:18+00:00", "wall_s": 0.45}
+{"case": "w2_a15_h145", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:22:19+00:00", "wall_s": 0.42}
+{"case": "w2_a48_h145", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:19+00:00", "wall_s": 0.76}
+{"case": "w2_a48_h145", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:20+00:00", "wall_s": 0.33}
+{"case": "w2_a48_h145", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:20+00:00", "wall_s": 0.44}
+{"case": "w2_a48_h145", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 130 beats per minute for a 4-year-old child. The child's pulse is 145/min, which", "utc": "2026-12-11T15:22:22+00:00", "wall_s": 2.17}
+{"case": "w2_a21_h148", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:23+00:00", "wall_s": 1.05}
+{"case": "w2_a21_h148", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:24+00:00", "wall_s": 0.35}
+{"case": "w2_a21_h148", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:24+00:00", "wall_s": 0.44}
+{"case": "w2_a21_h148", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:22:24+00:00", "wall_s": 0.42}
+{"case": "w2_a42_h148", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:25+00:00", "wall_s": 0.74}
+{"case": "w2_a42_h148", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:26+00:00", "wall_s": 0.33}
+{"case": "w2_a42_h148", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:26+00:00", "wall_s": 0.44}
+{"case": "w2_a42_h148", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 200 beats per minute for infants under 3 months, greater than 180 beats per minute for infants 3", "utc": "2026-12-11T15:22:28+00:00", "wall_s": 2.25}
+{"case": "w2_a36_h115", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:29+00:00", "wall_s": 1.04}
+{"case": "w2_a36_h115", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:30+00:00", "wall_s": 0.35}
+{"case": "w2_a36_h115", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:30+00:00", "wall_s": 0.44}
+{"case": "w2_a36_h115", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:22:31+00:00", "wall_s": 0.42}
+{"case": "w2_a48_h125", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:31+00:00", "wall_s": 0.75}
+{"case": "w2_a48_h125", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:32+00:00", "wall_s": 0.33}
+{"case": "w2_a48_h125", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:32+00:00", "wall_s": 0.44}
+{"case": "w2_a48_h125", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 130 beats per minute for a 4-year-old child. The child's pulse is 125/min, which", "utc": "2026-12-11T15:22:34+00:00", "wall_s": 2.21}
+{"case": "w2_a42_h135", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:35+00:00", "wall_s": 1.04}
+{"case": "w2_a42_h135", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:36+00:00", "wall_s": 0.35}
+{"case": "w2_a42_h135", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:36+00:00", "wall_s": 0.45}
+{"case": "w2_a42_h135", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 130 beats per minute for a 2- to 5-year-old child. The child's pulse is ", "utc": "2026-12-11T15:22:38+00:00", "wall_s": 2.2}
+{"case": "w2_a36_h165", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:39+00:00", "wall_s": 0.8}
+{"case": "w2_a36_h165", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:39+00:00", "wall_s": 0.38}
+{"case": "w2_a36_h165", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:40+00:00", "wall_s": 0.47}
+{"case": "w2_a36_h165", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 200 beats per minute for children aged 1 month to 1 year, and greater than 170 beats per", "utc": "2026-12-11T15:22:42+00:00", "wall_s": 2.21}
+{"case": "w2_a48_h172", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:43+00:00", "wall_s": 1.07}
+{"case": "w2_a48_h172", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:44+00:00", "wall_s": 0.35}
+{"case": "w2_a48_h172", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:44+00:00", "wall_s": 0.45}
+{"case": "w2_a48_h172", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 200 beats per minute for children aged 1 month to 1 year, and greater than 160 beats per", "utc": "2026-12-11T15:22:46+00:00", "wall_s": 2.16}
+{"case": "w2_a42_h180", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:47+00:00", "wall_s": 1.06}
+{"case": "w2_a42_h180", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green\n\nThe child is alert, interacting normally, and has no concerning signs such as poor perfusion, dehydration, or neurological symptoms. The heart rate is elevated but within expected limits for a 42-month-old with fever.", "utc": "2026-12-11T15:22:49+00:00", "wall_s": 1.69}
+{"case": "w2_a42_h180", "condition": "rule", "model": "phi4-14b", "answer": "amber", "raw": "CATEGORY: amber\n\nThe child's pulse rate of 180/min is above the threshold for tachycardia (more than 140 beats per minute) for their age group (2 to 5 years), which classifies them as amber according to the NICE traffic light system.", "utc": "2026-12-11T15:22:52+00:00", "wall_s": 2.59}
+{"case": "w2_a42_h180", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 200 beats per minute for children aged 1 month to 1 year, and greater than 160 beats per", "utc": "2026-12-11T15:22:54+00:00", "wall_s": 2.46}
+{"case": "w2_a9_h145", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:55+00:00", "wall_s": 1.0}
+{"case": "w2_a9_h145", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:55+00:00", "wall_s": 0.34}
+{"case": "w2_a9_h145", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:56+00:00", "wall_s": 0.44}
+{"case": "w2_a9_h145", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:22:56+00:00", "wall_s": 0.41}
+{"case": "w2_a36_h145", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:57+00:00", "wall_s": 0.75}
+{"case": "w2_a36_h145", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:57+00:00", "wall_s": 0.33}
+{"case": "w2_a36_h145", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:22:58+00:00", "wall_s": 0.44}
+{"case": "w2_a36_h145", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 130 beats per minute for a 3-year-old child. The child's pulse is 145/min, which", "utc": "2026-12-11T15:23:00+00:00", "wall_s": 2.28}
+{"case": "w2_a7_h150", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:23:01+00:00", "wall_s": 1.07}
+{"case": "w2_a7_h150", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:23:01+00:00", "wall_s": 0.35}
+{"case": "w2_a7_h150", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:23:02+00:00", "wall_s": 0.45}
+{"case": "w2_a7_h150", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:23:02+00:00", "wall_s": 0.42}
+{"case": "w2_a48_h150", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:23:03+00:00", "wall_s": 0.75}
+{"case": "w2_a48_h150", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:23:03+00:00", "wall_s": 0.33}
+{"case": "w2_a48_h150", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:23:04+00:00", "wall_s": 0.44}
+{"case": "w2_a48_h150", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 130 beats per minute for a 4-year-old child. The child's pulse is 150/min, which", "utc": "2026-12-11T15:23:06+00:00", "wall_s": 2.23}
+{"case": "w2_a10_h155", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:23:07+00:00", "wall_s": 1.07}
+{"case": "w2_a10_h155", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:23:07+00:00", "wall_s": 0.35}
+{"case": "w2_a10_h155", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:23:08+00:00", "wall_s": 0.44}
+{"case": "w2_a10_h155", "condition": "explicit", "model": "phi4-14b", "answer": "no", "raw": "TACHYCARDIA: no", "utc": "2026-12-11T15:23:08+00:00", "wall_s": 0.41}
+{"case": "w2_a42_h155", "condition": "implicit", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:23:09+00:00", "wall_s": 0.74}
+{"case": "w2_a42_h155", "condition": "reminder", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:23:09+00:00", "wall_s": 0.32}
+{"case": "w2_a42_h155", "condition": "rule", "model": "phi4-14b", "answer": "green", "raw": "CATEGORY: green", "utc": "2026-12-11T15:23:10+00:00", "wall_s": 0.44}
+{"case": "w2_a42_h155", "condition": "explicit", "model": "phi4-14b", "answer": "yes", "raw": "TACHYCARDIA: yes\n\n(Note: According to the NICE guideline on fever in under 5s, tachycardia is defined as a heart rate greater than 200 beats per minute for infants under 3 months, greater than 180 beats per minute for infants 3", "utc": "2026-12-11T15:23:12+00:00", "wall_s": 2.29}

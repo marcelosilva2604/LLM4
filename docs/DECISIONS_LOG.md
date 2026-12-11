@@ -1,0 +1,15 @@
+# Decisions log
+
+- 2026-12-11: pilot protocol and code written before any model call. sha256:
+    6d4accd2c9c1b8d2e2cde398c91538a050ea610f0570d5ce3143f2ea1f5ea94a  docs/PROTOCOL.md
+    bd74a1fbee0aa755e335d3eeda61722bce1f7d130c04e1b26a381ce551b739aa  src/pilot.py
+    9b0700914095b0fabd5ff4e8e54ea474d793065811f896b10e075a15c8688c79  results/pilot/cases.json
+- 2026-12-11: pilot run once (4 local models + claude-opus-5-5, 288 calls each; API estimate USD 0.94). Rule outcome: GO not met (only claude-opus-5-5 had explicit S >= 0.80, and its gap was 0.06); CEILING not met; FLOOR not met. Falls under "report to the author and decide". No rule or outcome changed.
+- 2026-12-11: amendment 1 and round 2 code written before round 2 calls. sha256:
+    e8b3f4f575d46184e20b4134fc790f882ed6cca0203861224568db41c59877a1  docs/PROTOCOL.md
+    1eba497bfdf940786cee3bec059b7b77074eecb99ac722b3da169bda3c81d5f7  src/pilot2.py
+    b514a366b439d557f866a928a4d6d33bcfbbe766a2a4e283e122238c7e327c14  results/pilot_long/cases.json
+- 2026-12-11: confirmatory draft v2 after a hostile review of v1; not frozen.
+- 2026-12-11: exploratory pilot reasoning run stopped before completion to free the machine (qwen3.8-27b complete, medgemma-27b partial, two models not run).
+- 2026-12-11: confirmatory protocol v3 frozen at commit 6866c55; runs started.
+- 2026-12-11 about 17:07: local runner stopped and restarted as two processes (gemma3-27b resume, phi4-14b) after adding a --models argument; runs resume from the answered cases. No change to cases, prompts, parsing or analysis.
