@@ -16,3 +16,4 @@
 - 2026-12-11: extension protocol (docs/PROTOCOL_EXTENSIONS.md) written and published before any extension call; designs E1 to E5 follow the confirmatory results and are labelled extensions.
 - 2026-12-11: extensions E1 to E5 completed (E1 to E4 by API on six commercial models; E5 on existing outputs). Deviations: call rate was raised by restarting the runner with more workers (resumed from answered jobs); no change to cases, prompts, parsing or analysis. Outputs for E4 are not redistributed.
 - 2026-12-11: addendum 2 (E6 other small-tier and previous-generation models by a fixed roster rule; E7 local reasoning arm) published before any E6 or E7 call.
+- 2026-12-11: E7 sampling changed from temperature 0 to the thinking-mode settings after repetition loops in test calls; recorded in addendum 2 before the run.

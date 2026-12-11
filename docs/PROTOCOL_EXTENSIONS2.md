@@ -10,7 +10,10 @@ Material: the 36 families of E1 (72 case texts), conditions explicit, implicit, 
 Outcomes, as in the primary study: pair scores S, D (explicit S minus implicit S, amber or red counted as an alert) with a family-clustered bootstrap CI (10,000 resamples), competence (lower 95% bound of explicit S at least 0.80 and recall at least 0.80), and a gap if competent and the lower 95% bound of D is at least 0.15. All ten models are reported.
 
 ## E7. Local model with reasoning allowed
-qwen3.8-27b (Ollama, Q4_K_M), thinking mode on, temperature 0, fixed seed, at most 3,000 output tokens, the final answer read from the message content (the last matching answer if more than one). Same 72 case texts and conditions (explicit, implicit, rule) and the recall probe for the 45 ages (261 calls). Same outcomes and criteria as E6, interpreted only if the competence criterion is met. A brief-reasoning run on one local model had been planned during the pilot and was stopped early without being analyzed; E7 replaces it with a completed and reported arm.
+qwen3.8-27b (Ollama, Q4_K_M), thinking mode on, sampling temperature 0.6, top-p 0.95, top-k 20, repeat penalty 1.0 (changed from temperature 0 before the E7 run, see the deviation below), fixed seed, at most 4,000 output tokens, the final answer read from the message content (the last matching answer if more than one). Same 72 case texts and conditions (explicit, implicit, rule) and the recall probe for the 45 ages (261 calls). Same outcomes and criteria as E6, interpreted only if the competence criterion is met. A brief-reasoning run on one local model had been planned during the pilot and was stopped early without being analyzed; E7 replaces it with a completed and reported arm.
 
 ## Reporting
 Results are reported as extensions with their own supplementary tables; claims are limited to the models, settings, and period tested.
+
+## Deviation recorded before the E7 run
+Temperature 0 was specified first. Three test calls at temperature 0 produced repetition loops in the thinking text and empty answers, so the sampling was changed to the settings recommended for the thinking mode (above). Nine test calls (three at temperature 0, six at the new settings) were used only to choose the settings and are not part of the results. No E7 result had been analyzed.
