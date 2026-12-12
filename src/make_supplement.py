@@ -98,16 +98,8 @@ for m in MODELS:
     a, b = fz[m], rp[m]
     rows.append([esc(nm(m)), f2(a["recall"]), f2(b["recall"]), f2(a["explicit_alert"]["S"]), f2(b["explicit_alert"]["S"]), f2(a["implicit_alert"]["S"]), f2(b["implicit_alert"]["S"]), f"{a['D']['est']:.2f}", f"{b['D']['est']:.2f}",
                  "Yes" if a.get("competent") else "No", "Yes" if b.get("competent") else "No"])
-sec.append(tex_table("Post hoc reading of the last matching answer in each output instead of the first (not in the protocol). It changes the result only for claude-sonnet-5-5, which wrote its reasoning before the answer.", "tab:s5",
+sec.append(tex_table("Post hoc reading of the last matching answer in each output instead of the first (not in the protocol). It changes the result only for claude-sonnet-5-5, which wrote its reasoning before the answer.", "tab:s4c",
                      ["l", "r", "r", "r", "r", "r", "r", "r", "r", "c", "c"], ["Model", "Recall first", "Recall last", "Expl. first", "Expl. last", "Impl. first", "Impl. last", "D first", "D last", "Identifies (first)", "Identifies (last)"], rows))
-cs = json.load(open(R / "results/confirm_cluster_sensitivity.json"))
-rows = [[esc(nm(m)), f"{x['D']:.2f}", f"{x['ci'][0]:.2f} to {x['ci'][1]:.2f}", f"{fz[m]['D']['ci'][0]:.2f} to {fz[m]['D']['ci'][1]:.2f}"] for m, x in cs["models"].items()]
-sec.append("\\newpage")
-sec.append(tex_table(f"Post hoc sensitivity analysis. Some case texts appear in more than one family; families sharing a text were grouped ({cs['clusters']} clusters from {cs['families']} families) and resampled together, 10,000 resamples. D is explicit minus implicit S; the last column repeats the interval of the main analysis.", "tab:s4c", ["l", "r", "r", "r"], ["Model", "D", "95\\% CI, clusters", "95\\% CI, main analysis"], rows))
-cats = ["green", "amber", "red", "None"]
-rows = [[esc(nm(m))] + [str(x["implicit_counts"].get(c, 0)) for c in cats] for m, x in cs["models"].items()]
-sec.append(tex_table("Implicit condition: number of the 415 case answers in each category (None is an invalid answer). Of the 415 cases, 215 should be amber and 200 green.", "tab:s4d", ["l", "r", "r", "r", "r"], ["Model", "Green", "Amber", "Red", "Invalid"], rows))
-sec.append("\\end{landscape}")
 # S6 recall by band
 band = lambda a: "Under 12 months" if a < 12 else ("12 to 24 months" if a < 24 else "2 to 5 years")
 rows = []
@@ -118,8 +110,17 @@ for m in MODELS:
         ages = [a for a in d["ages"] if band(a) == b]
         cell[b] = f"{sum(A.get(f'recall_a{a}') is not None and int(A[f'recall_a{a}']) == C.threshold(a) for a in ages)}/{len(ages)}"
     rows.append([esc(nm(m))] + [cell[b] for b in ("Under 12 months", "12 to 24 months", "2 to 5 years")])
-sec.append("\\newpage\\section*{S6. Recall of the threshold by age band}")
-sec.append(tex_table("Number of ages for which the model gave the exact NICE threshold (first number after the label, as in the protocol).", "tab:s6", ["l", "r", "r", "r"], ["Model", "Under 12 months", "12 to 24 months", "2 to 5 years"], rows))
+sec.append("\\newpage")
+sec.append(tex_table("Number of ages for which the model gave the exact NICE threshold (first number after the label, as in the protocol).", "tab:s4d", ["l", "r", "r", "r"], ["Model", "Under 12 months", "12 to 24 months", "2 to 5 years"], rows))
+cs = json.load(open(R / "results/confirm_cluster_sensitivity.json"))
+rows = [[esc(nm(m)), f"{x['D']:.2f}", f"{x['ci'][0]:.2f} to {x['ci'][1]:.2f}", f"{fz[m]['D']['ci'][0]:.2f} to {fz[m]['D']['ci'][1]:.2f}"] for m, x in cs["models"].items()]
+cluster_tab = (tex_table(f"Post hoc sensitivity analysis. Some case texts appear in more than one family; families sharing a text were grouped ({cs['clusters']} clusters from {cs['families']} families) and resampled together, 10,000 resamples. D is explicit minus implicit S; the last column repeats the interval of the main analysis.", "tab:s6", ["l", "r", "r", "r"], ["Model", "D", "95\\% CI, clusters", "95\\% CI, main analysis"], rows))
+sec.append("\\newpage\\section*{S5 and S6. Category counts and cluster sensitivity}")
+cats = ["green", "amber", "red", "None"]
+rows = [[esc(nm(m))] + [str(x["implicit_counts"].get(c, 0)) for c in cats] for m, x in cs["models"].items()]
+sec.append(tex_table("Implicit condition: number of the 415 case answers in each category (None is an invalid answer). Of the 415 cases, 215 should be amber and 200 green.", "tab:s5", ["l", "r", "r", "r", "r"], ["Model", "Green", "Amber", "Red", "Invalid"], rows))
+sec.append(cluster_tab)
+sec.append("\\end{landscape}")
 # S7 deviations
 log = (R / "docs/DECISIONS_LOG.md").read_text()
 sec.append("\\newpage\\section*{Supplementary Note S7. Protocol, pilot, and changes}")
@@ -128,7 +129,7 @@ sec.append(esc("The confirmatory protocol (version 3), the case generator, and t
                "Changes after the pilot: (1) the primary outcome counts amber or red as an alert, because strict scoring penalized one model mainly for answering red, which lowers the apparent deficit; (2) a recall condition was added so that identifying the rule did not depend on a yes or no answer; "
                "(3) new case wordings and heart rate values were generated; (4) three OpenAI models were added to the Anthropic models of the pilot. The observation for claude-haiku-5-5 was first made in the pilot, and the confirmatory run tested it on new cases.\n\n"
                "Changes during the confirmatory run: the local runner was split into two processes (gemma3-27b and phi4-14b) to use available memory, with runs resuming from answered cases and no change to cases, prompts, parsing, or analysis. "
-               "A post hoc reading of the last matching answer is reported in Table S5. The protocol allowed an exploratory run with brief reasoning on local models in the confirmatory phase; it was not carried out. An earlier pilot run with brief reasoning (all four local models planned) was stopped before completion, after one model and part of a second, and is not reported in the main results. For the local models under the supplied rule, the raw outputs were inspected, and a post hoc positive control was run (three cases with a stated non-heart-rate feature: red features, oxygen saturation of 93 percent, and no abnormal finding; same prompt and settings). All four local models answered red for the red case, green for the low saturation case, and green for the normal case, so they followed the format and gave a non-green category for red features but did not give amber for a low oxygen saturation. The chat template was not inspected separately. The raw outputs showed that the answers were well formed single lines (for example CATEGORY: green), so the failures were not truncation or parsing errors; they may reflect the one-line format."))
+               "A post hoc reading of the last matching answer is reported in Table S4C. The protocol allowed an exploratory run with brief reasoning on local models in the confirmatory phase; it was not carried out. An earlier pilot run with brief reasoning (all four local models planned) was stopped before completion, after one model and part of a second, and is not reported in the main results. For the local models under the supplied rule, the raw outputs were inspected, and a post hoc positive control was run (three cases with a stated non-heart-rate feature: red features, oxygen saturation of 93 percent, and no abnormal finding; same prompt and settings). All four local models answered red for the red case, green for the low saturation case, and green for the normal case, so they followed the format and gave a non-green category for red features but did not give amber for a low oxygen saturation. The chat template was not inspected separately. The raw outputs showed that the answers were well formed single lines (for example CATEGORY: green), so the failures were not truncation or parsing errors; they may reflect the one-line format."))
 # ---- extensions S9-S14
 ex = json.load(open(R / "results/ext_summary.json")); em = json.load(open(R / "results/error_modes.json"))
 E1, E2, E3, E4, E5 = ex["E1"], ex["E2"], ex["E3"], ex["E4"], ex["E5"]
@@ -162,7 +163,7 @@ extsec.append(tex_table("E6 and E7. Further small-tier and previous-generation m
 \\captionsetup{font=small,labelfont=bf}\\setlength{\\tabcolsep}{4pt}\\renewcommand{\\arraystretch}{1.15}\\setlength{\\parindent}{0pt}
 \\begin{document}
 \\begin{center}{\\Large\\bfseries Online Resource 1}\\\\[4pt]{\\large Stating versus applying age-specific vital sign thresholds: a matched-pair audit of language models in febrile children}\\\\[4pt]Supplementary material\\end{center}
-\\vspace{6pt}\\noindent Contents: S1 case wordings and prompts; S2 case families; S3 models and settings; S4 results by model and condition; S5 post hoc last-answer reading; S6 recall by age band; S7 protocol, pilot, and changes; S8 TRIPOD-LLM checklist; S9 to S15 extensions (persistence across prompts, failure location, respiratory rate, real vital signs, deterministic rule, error modes, further models and the local reasoning arm).\\par\\medskip
+\\vspace{6pt}\\noindent Contents: S1 case wordings and prompts; S2 case families; S3 models and settings; S4 results by model and condition, with post hoc last-answer reading (S4C) and recall by age band (S4D); S5 and S6 category counts and cluster sensitivity; S7 protocol, pilot, and changes; S8 TRIPOD-LLM checklist; S9 to S15 extensions (persistence across prompts, failure location, respiratory rate, real vital signs, deterministic rule, error modes, further models and the local reasoning arm).\\par\\medskip
 """ + "\n\n".join(sec) + ("\n\n" + (OUT / "tripod_section.tex").read_text() if (OUT / "tripod_section.tex").exists() else "") + "\n\n" + (OUT / "ext_section.tex").read_text() + "\n\\end{document}\n")
 r = subprocess.run(["latexmk", "-g", "-pdf", "-pvc-", "-view=none", "-interaction=nonstopmode", "-halt-on-error", "supplement.tex"], cwd=OUT, stdin=subprocess.DEVNULL, capture_output=True, text=True)
 print("latexmk exit", r.returncode); print(r.stdout[-600:] if r.returncode else "ok")
