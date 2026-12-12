@@ -20,6 +20,9 @@ Code: `src/ext.py` (cases and runner), `src/ext_analyze.py`, `src/error_modes.py
 ## Reproducing
 `python src/confirm.py build` regenerates the cases (fixed seed); `python src/run_analysis.py` recomputes the tables from `results/confirm/*.jsonl`. New model calls need API keys in `.env` (not included) or a local Ollama server.
 
+## Extensions
+`docs/PROTOCOL_EXTENSIONS.md` (E1 to E5) and `docs/PROTOCOL_EXTENSIONS2.md` (E6, ten further models, and E7, a local reasoning arm) were published before the corresponding calls. Outputs of E6 and E7 are in `results/ext2/` and their summary in `results/ext2_summary.json` (`python src/ext2_analyze.py`); the E6 table is built by `src/make_table5.py`.
+
 ## Provenance and limits
 - The confirmatory protocol, case generator, and analysis code were committed to a local repository (commit 6866c55) before any confirmatory call. This public repository was created afterwards, so it carries no timestamp from before the runs; later additions are marked in `docs/DECISIONS_LOG.md`.
 - The only edits to the code relative to that commit are the import paths for the helper modules and the `.env` location.
