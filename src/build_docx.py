@@ -9,7 +9,7 @@ M = Path(__file__).resolve().parents[1] / "manuscript"
 rd = lambda n: (M / n).read_text().strip() + "\n"
 CAP = {
  "TABLE1": "**Table 1** Illustrative pairs (ages in months, heart rate in beats per minute) and the five conditions.",
- "TABLE2": "**Table 2** Results by model. S is the pair score; recall is the share of the 45 ages with the exact threshold (in parentheses, on last-answer reading); D is explicit S minus implicit S, with amber or red counted as an alert. Does not apply: the model met the criteria for identifying the rule and for a gap; no gap detected: it met the first and not the second; not identified: it did not meet the criterion for identifying the rule (met post hoc: on last-answer reading).",
+ "TABLE2": "**Table 2** Results by model. S is the pair score; recall is the share of the 45 ages with the exact threshold (in parentheses, on last-answer reading); D is explicit S minus implicit S, with amber or red counted as an alert. Gap criterion met: the model met the criteria for identifying the rule and for a gap; no gap detected: it met the first and not the second; not identified: it did not meet the criterion for identifying the rule (met post hoc: on last-answer reading).",
  "TABLE3": "**Table 3** Extensions. Flag given: pair score when the case stated, correctly, whether the heart rate was above the limit for the age. Respiratory rate: D for the second age-dependent rule (36 families). Real vital signs: D in 134 children with a real and a counterfactual age.",
  "TABLE4": "**Table 4** Ten further small-tier and previous-generation models on 36 families (261 calls each). The identification criterion required the lower 95% bound of explicit S (in parentheses) and the recall to be at least 0.80.",
 }

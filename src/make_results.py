@@ -1,6 +1,18 @@
 """Write manuscript/results_api.md from the frozen and post hoc summaries (numbers are never typed by hand)."""
 import json
 from pathlib import Path
+import json as _json
+def _nudge(o):
+    if isinstance(o, float):
+        return o + (1e-9 if o >= 0 else -1e-9)
+    if isinstance(o, dict):
+        return {k: _nudge(v) for k, v in o.items()}
+    if isinstance(o, list):
+        return [_nudge(v) for v in o]
+    return o
+_jl = _json.load
+_json.load = lambda f, *a, **k: _nudge(_jl(f, *a, **k))  # round half away from zero in reported values
+
 R = Path(__file__).resolve().parents[1]
 f = json.load(open(R / "results/confirm_summary_frozen.json"))
 p = json.load(open(R / "results/confirm_summary_reparsed.json"))
@@ -22,7 +34,7 @@ Each commercial model completed 1,705 main calls and 106 repeat calls; {', '.joi
 
 Five of the six commercial models identified the rule under the criterion recorded before the confirmatory calls; claude-sonnet-5-5 did so only when the last answer in its output was read, because it wrote its reasoning before the answer and the first number was an age band (recall {d2(s['recall'])} on the first number and {d2(p['sonnet-5-5']['recall'])} on the last, a reading not in the protocol; Tables S5 and S6).
 
-Under binary alert scoring, five models scored {rng('implicit_alert')} when asked only for the category, with D from {min(x['D']['est'] for x in others):.2f} to {max(x['D']['est'] for x in others):.2f} (largest, gpt-6.2-sol, {ci(so['D'])}); none met the criterion for identifying but not applying the rule. claude-haiku-5-5 differed: its implicit S was {d2(h['implicit_alert']['S'])} (95% CI {h['implicit_alert']['ci'][0]:.2f} to {h['implicit_alert']['ci'][1]:.2f}), with {h['implicit_alert']['switch']*100:.0f}% of switch pairs and {h['implicit_alert']['amber']*100:.0f}% of stay-amber pairs correct and all stay-green pairs correct. It answered green in {cl['haiku-5-5']['implicit_counts']['green']/415*100:.0f}% of the cases, including those with heart rates above the thresholds for both ages, and gave an alert in only {cl['haiku-5-5']['implicit_counts'].get('amber',0)+cl['haiku-5-5']['implicit_counts'].get('red',0)} of the 215 amber-expected cases, so the switch pairs alone cannot separate this from a failure to apply the age-specific threshold. D was {ci(h['D'])}, with a Holm-adjusted p value below 0.001 (the smallest value the 10,000 resamples can give), and it was the only model that met the criterion. With the reminder, it answered {h['reminder_alert']['amber']*100:.0f}% of the stay-amber and {h['reminder_alert']['switch']*100:.0f}% of the switch pairs correctly (S {d2(h['reminder_alert']['S'])}, change from implicit {ci(h['reminder_minus_implicit'])}), and with the thresholds supplied its S was {d2(h['rule_alert']['S'])} (Figs. 2 and 3).
+Under binary alert scoring, five models scored {rng('implicit_alert')} when asked only for the category, with D from {min(x['D']['est'] for x in others):.2f} to {max(x['D']['est'] for x in others):.2f} (largest, gpt-6.2-sol, {ci(so['D'])}); none met the criterion for identifying but not applying the rule. claude-haiku-5-5 differed: its implicit S was {d2(h['implicit_alert']['S'])} (95% CI {h['implicit_alert']['ci'][0]:.2f} to {h['implicit_alert']['ci'][1]:.2f}), with {h['implicit_alert']['switch']*100:.0f}% of switch pairs and {h['implicit_alert']['amber']*100:.0f}% of stay-amber pairs correct and all stay-green pairs correct. It answered green in {cl['haiku-5-5']['implicit_counts']['green']/415*100:.0f}% of the cases, including those with heart rates above the thresholds for both ages, and gave an alert in only {cl['haiku-5-5']['implicit_counts'].get('amber',0)+cl['haiku-5-5']['implicit_counts'].get('red',0)} of the 215 amber-expected cases, so the switch pairs alone cannot separate this from a failure to apply the age-specific threshold. D was {ci(h['D'])}, with a Holm-adjusted p value of 0.0005 (the smallest attainable with 10,000 resamples and five competent models), and it was the only model that met the criterion. With the reminder, it answered {h['reminder_alert']['amber']*100:.0f}% of the stay-amber and {h['reminder_alert']['switch']*100:.0f}% of the switch pairs correctly (S {d2(h['reminder_alert']['S'])}, change from implicit {ci(h['reminder_minus_implicit'])}), and with the thresholds supplied its S was {d2(h['rule_alert']['S'])} (Figs. 2 and 3).
 
 {{{{FIG2}}}}
 

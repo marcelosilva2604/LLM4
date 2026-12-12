@@ -4,6 +4,18 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).parent))
 import confirm as C
+import json as _json
+def _nudge(o):
+    if isinstance(o, float):
+        return o + (1e-9 if o >= 0 else -1e-9)
+    if isinstance(o, dict):
+        return {k: _nudge(v) for k, v in o.items()}
+    if isinstance(o, list):
+        return [_nudge(v) for v in o]
+    return o
+_jl = _json.load
+_json.load = lambda f, *a, **k: _nudge(_jl(f, *a, **k))  # round half away from zero in reported values
+
 R = C.ROOT
 OUT = R / "manuscript/supplement"
 OUT.mkdir(exist_ok=True)
@@ -111,7 +123,7 @@ sec.append(tex_table("Number of ages for which the model gave the exact NICE thr
 # S7 deviations
 log = (R / "docs/DECISIONS_LOG.md").read_text()
 sec.append("\\newpage\\section*{Supplementary Note S7. Protocol, pilot, and changes}")
-sec.append(esc("The confirmatory protocol (version 3), the case generator, and the analysis code were committed to a local version-control repository before any confirmatory call; the public repository was created afterwards, and the extension addendum was published there before the extension calls. "
+sec.append(esc("The confirmatory protocol (version 3), the case generator, and the analysis code were committed to a local version-control repository before any confirmatory call; the public repository was created afterwards, and the two extension addenda were published there before the corresponding calls. "
                "Two pilot rounds preceded it (72 synthetic cases in four conditions; four local models and claude-opus-5-5 in round 1; claude-sonnet-5-5 and claude-haiku-5-5, long narratives, and an exploratory run with brief reasoning allowed in round 2). Pilot cases and wordings were excluded from the confirmatory set.\n\n"
                "Changes after the pilot: (1) the primary outcome counts amber or red as an alert, because strict scoring penalized one model mainly for answering red, which lowers the apparent deficit; (2) a recall condition was added so that identifying the rule did not depend on a yes or no answer; "
                "(3) new case wordings and heart rate values were generated; (4) three OpenAI models were added to the Anthropic models of the pilot. The observation for claude-haiku-5-5 was first made in the pilot, and the confirmatory run tested it on new cases.\n\n"
@@ -150,7 +162,7 @@ extsec.append(tex_table("E6 and E7. Further small-tier and previous-generation m
 \\captionsetup{font=small,labelfont=bf}\\setlength{\\tabcolsep}{4pt}\\renewcommand{\\arraystretch}{1.15}\\setlength{\\parindent}{0pt}
 \\begin{document}
 \\begin{center}{\\Large\\bfseries Online Resource 1}\\\\[4pt]{\\large Stating versus applying age-specific vital sign thresholds: a matched-pair audit of language models in febrile children}\\\\[4pt]Supplementary material\\end{center}
-\\vspace{6pt}\\noindent Contents: S1 case wordings and prompts; S2 case families; S3 models and settings; S4 results by model and condition; S5 post hoc last-answer reading; S6 recall by age band; S7 protocol, pilot, and changes; S8 TRIPOD-LLM checklist; S9 to S15 extensions (reproducibility, failure location, respiratory rate, real vital signs, deterministic rule, error modes, further models and the local reasoning arm).\\par\\medskip
+\\vspace{6pt}\\noindent Contents: S1 case wordings and prompts; S2 case families; S3 models and settings; S4 results by model and condition; S5 post hoc last-answer reading; S6 recall by age band; S7 protocol, pilot, and changes; S8 TRIPOD-LLM checklist; S9 to S15 extensions (persistence across prompts, failure location, respiratory rate, real vital signs, deterministic rule, error modes, further models and the local reasoning arm).\\par\\medskip
 """ + "\n\n".join(sec) + ("\n\n" + (OUT / "tripod_section.tex").read_text() if (OUT / "tripod_section.tex").exists() else "") + "\n\n" + (OUT / "ext_section.tex").read_text() + "\n\\end{document}\n")
 r = subprocess.run(["latexmk", "-g", "-pdf", "-pvc-", "-view=none", "-interaction=nonstopmode", "-halt-on-error", "supplement.tex"], cwd=OUT, stdin=subprocess.DEVNULL, capture_output=True, text=True)
 print("latexmk exit", r.returncode); print(r.stdout[-600:] if r.returncode else "ok")

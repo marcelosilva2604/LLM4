@@ -8,7 +8,7 @@ import confirm as C
 ROOT = C.ROOT
 EXT = ROOT / "results/ext"
 COMM = ["opus-5-5", "sonnet-5-5", "haiku-5-5", "gpt-6.2-astra", "gpt-6.2-sol", "gpt-6-luna"]
-B = 5000
+B = 10000
 rng = np.random.default_rng(20261215)
 thr = lambda a: 160 if a < 12 else (150 if a < 24 else 140)
 
