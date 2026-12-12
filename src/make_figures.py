@@ -60,7 +60,7 @@ for i, (n, t) in enumerate(conds):
     y = 46.5 - i * 8.6
     hi = n in ("Explicit", "Implicit")
     box(60, y - 3.3, 38.5, 6.6, f"{n}: {t}", fc="#DCEBF7" if n == "Explicit" else ("#FBE0CC" if n == "Implicit" else "white"), ec=BLUE if n == "Explicit" else (ORANGE if n == "Implicit" else DARK), fs=8.2, bold=False)
-ax.text(50, 3.6, "S = 0.5 \u00d7 (switch pairs correct) + 0.5 \u00d7 mean(stay-green, stay-amber pairs correct); always green gives 0.25.\nD = explicit S \u2212 implicit S.", fontsize=7.8, ha="center", va="center", color=DARK, linespacing=1.35)
+ax.text(50, 3.6, "Pair score = 0.5 \u00d7 (switch pairs correct) + 0.5 \u00d7 mean(stay-green, stay-amber pairs correct); always green gives 0.25.\nGap = explicit score \u2212 implicit score.", fontsize=7.8, ha="center", va="center", color=DARK, linespacing=1.35)
 save(fig, 1)
 
 # ---------------- Figure 2: explicit vs implicit
@@ -75,14 +75,14 @@ for m in ORDER:
     ax.errorbar(im["S"], y, xerr=[[max(0, im["S"] - im["ci"][0])], [max(0, im["ci"][1] - im["S"])]], fmt="D", color=ORANGE, ms=5.6, capsize=2.2, lw=0.9, zorder=4, mec="white", mew=0.7)
     dd = fz[m]["D"]
     ax.text(1.04, y, f"{dd['est']:.2f} ({dd['ci'][0]:.2f} to {dd['ci'][1]:.2f})", transform=ax.get_yaxis_transform(), va="center", ha="left", fontsize=8.5, color=DARK)
-ax.text(1.04, n - 0.15, "D (95% CI)", transform=ax.get_yaxis_transform(), va="center", ha="left", fontsize=9, fontweight="bold")
+ax.text(1.04, n - 0.15, "gap (95% CI)", transform=ax.get_yaxis_transform(), va="center", ha="left", fontsize=9, fontweight="bold")
 ax.axhline(3.75 - 0.0, color="#D0D0D0", lw=0.6, ls="-", zorder=0)
 ax.text(0.455, 9.55, "Commercial", fontsize=8, color=GREY, va="center", bbox=dict(fc="white", ec="none", pad=1)); ax.text(0.455, 3.45, "Local", fontsize=8, color=GREY, va="center", bbox=dict(fc="white", ec="none", pad=1))
 ax.set_yticks([ys[m] for m in ORDER]); ax.set_yticklabels([lab(m) for m in ORDER])
 ax.set_ylim(-1.3, n - 0.2); ax.set_xlim(0.2, 1.04)
 ax.axvline(0.25, color="#9A9A9A", lw=0.8, ls=":", zorder=0)
 ax.text(0.256, -0.97, "always green = 0.25", fontsize=7.8, color=GREY, va="center")
-ax.set_xlabel("Pair score S (amber or red counted as an alert)")
+ax.set_xlabel("Pair score (amber or red counted as an alert)")
 ax.spines[["top", "right"]].set_visible(False); ax.tick_params(axis="y", length=0)
 ax.set_xticks([0.2, 0.4, 0.6, 0.8, 1.0])
 ax.plot([], [], "o", color=BLUE, label="Asked whether the child has tachycardia (explicit)")

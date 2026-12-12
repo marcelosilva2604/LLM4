@@ -8,18 +8,17 @@ from docx.oxml.ns import qn
 M = Path(__file__).resolve().parents[1] / "manuscript"
 rd = lambda n: (M / n).read_text().strip() + "\n"
 CAP = {
- "TABLE1": "**Table 1** Illustrative pairs (ages in months, heart rate in beats per minute) and the five conditions.",
- "TABLE2": "**Table 2** Results by model. S is the pair score; recall is the share of the 45 ages with the exact threshold (in parentheses, on last-answer reading); D is explicit S minus implicit S, with amber or red counted as an alert. Gap criterion met: the model met the criteria for identifying the rule and for a gap; no gap detected: it met the first and not the second; not identified: it did not meet the criterion for identifying the rule (met post hoc: on last-answer reading).",
- "TABLE3": "**Table 3** Extensions. Flag given: pair score when the case stated, correctly, whether the heart rate was above the limit for the age. Respiratory rate: D for the second age-dependent rule (36 families). Real vital signs: D in 134 children with a real and a counterfactual age.",
- "TABLE4": "**Table 4** Ten further small-tier and previous-generation models on 36 families (261 calls each). The identification criterion required the lower 95% bound of explicit S (in parentheses) and the recall to be at least 0.80.",
+ "TABLE1": "**Table 1** Results by model. The pair score is 0.5 times the share of switch pairs correct plus 0.5 times the mean share of control pairs correct (always answering green scores 0.25); recall is the share of the 45 ages with the exact threshold (in parentheses, on last-answer reading); the gap is the explicit pair score minus the implicit pair score, with amber or red counted as an alert. Gap criterion met: the model met the criteria for identifying the rule and for a gap; no gap detected: it met the first and not the second; not identified: it did not meet the criterion for identifying the rule (met post hoc: on last-answer reading).",
+ "TABLE2": "**Table 2** Extensions. Flag given: pair score when the case stated, correctly, whether the heart rate was above the limit for the age. Respiratory rate: the gap for the second age-dependent rule (36 families). Real vital signs: the gap in 134 children with a real and a counterfactual age.",
+ "TABLE3": "**Table 3** Ten further small-tier and previous-generation models on 36 families (261 calls each). The identification criterion required the lower 95% bound of explicit score (in parentheses) and the recall to be at least 0.80.",
 }
 FIG = {
  "FIG1": "**Fig. 1** Study design. A switch pair has the same heart rate at two ages, so the expected category changes from green to amber; stay-green and stay-amber pairs are controls. Each model is asked about the rule directly and, separately, only for the category.",
- "FIG2": "**Fig. 2** Pair score S when each model was asked whether the child has tachycardia (circle) and when it was asked only for the traffic light category (diamond), with 95% bootstrap confidence intervals. Amber or red is counted as an alert, and always answering green scores 0.25.",
- "FIG3": "**Fig. 3** Recall of the threshold and pair score S in each condition, by model (amber or red counted as an alert). For claude-sonnet-5-5, recall is 0.58 when the first number in the output is read and 1.00 when the last answer is read.",
+ "FIG2": "**Fig. 2** Pair score when each model was asked whether the child has tachycardia (circle) and when it was asked only for the traffic light category (diamond), with 95% bootstrap confidence intervals. Amber or red is counted as an alert, and always answering green scores 0.25.",
+ "FIG3": "**Fig. 3** Recall of the threshold and pair score in each condition, by model (amber or red counted as an alert). For claude-sonnet-5-5, recall is 0.58 when the first number in the output is read and 1.00 when the last answer is read.",
  "FIG4": "**Fig. 4** Answers in the implicit condition, by model, for the cases in which green was expected (n = 200) and those in which amber was expected (n = 215).",
 }
-tables = {"TABLE1": "table1.md", "TABLE2": "table3.md", "TABLE3": "table4.md", "TABLE4": "table5.md"}
+tables = {"TABLE1": "table3.md", "TABLE2": "table4.md", "TABLE3": "table5.md"}
 def fill(text):
     for k, f in tables.items():
         text = text.replace("{{" + k + "}}", CAP[k] + "\n\n" + rd(f))
@@ -38,7 +37,7 @@ sec = doc.sections[0]
 sec.page_width, sec.page_height = Cm(21.0), Cm(29.7)
 for a in ("left_margin", "right_margin", "top_margin", "bottom_margin"):
     setattr(sec, a, Cm(2.5))
-WIDTHS = [[2.1, 3.0, 7.3, 3.6], [3.2, 1.8, 1.5, 1.5, 2.8, 1.8, 1.3, 2.1], [3.6, 3.0, 4.2, 4.2], [3.4, 1.3, 2.4, 1.4, 1.3, 3.1, 2.0]]
+WIDTHS = [[3.2, 1.8, 1.5, 1.5, 2.8, 1.8, 1.3, 2.1], [3.6, 3.0, 4.2, 4.2], [3.4, 1.3, 2.4, 1.4, 1.3, 3.1, 2.0]]
 def border(cell, **kw):
     tcPr = cell._tc.get_or_add_tcPr(); b = tcPr.find(qn("w:tcBorders"))
     if b is None:
@@ -71,7 +70,7 @@ for sh in doc.inline_shapes:
     sh.width = Cm(16.0); sh.height = int(Cm(16.0) * r)
 # captions: keep with next
 for p in doc.paragraphs:
-    if p.text.startswith(("Table 1 ", "Table 2 ", "Table 3 ", "Table 4 ")):
+    if p.text.startswith(("Table 1 ", "Table 2 ", "Table 3 ")):
         p.paragraph_format.keep_with_next = True
 doc.save(M / "Manuscript.docx")
 print("built", M / "Manuscript.docx", "tables", len(doc.tables))

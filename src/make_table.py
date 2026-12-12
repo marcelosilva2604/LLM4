@@ -17,7 +17,7 @@ R = Path(__file__).resolve().parents[1]
 f = json.load(open(R / "results/confirm_summary_frozen.json"))
 p = json.load(open(R / "results/confirm_summary_reparsed.json"))
 f2 = lambda x: f"{x:.2f}" if abs(x) >= 0.005 else "0.00"
-rows = ["| Model | Recall | Explicit S | Implicit S | D (95% CI) | Reminder S | Rule S | Verdict |",
+rows = ["| Model | Recall | Explicit score | Implicit score | gap (95% CI) | Reminder score | Rule score | Verdict |",
         "|---|---|---|---|---|---|---|---|"]
 NAME = {'opus-5-5': 'claude-opus-5-5', 'sonnet-5-5': 'claude-sonnet-5-5', 'haiku-5-5': 'claude-haiku-5-5'}
 for n, x in f.items():
